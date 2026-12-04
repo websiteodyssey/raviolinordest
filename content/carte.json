@@ -1,0 +1,465 @@
+{
+  "_lisezmoi": "Carte du site Ody (https://raviolinordest.sites.ody.app/carte, relevé du 04/12/2026) = leur carte Deliveroo : CHOIX DE LA CLIENTE, elle fait foi pour la v2 : prix confirmés (a_confirmer: false, plus de mention PRIX À CONFIRMER). Recopiée au caractère près depuis _source/ody-src/carte.ts (leur orthographe conservée ; seuls les emoji des catégories retirés, comme chez eux). Une seule carte pour les 5 adresses. titre_en = libellés EN de leur page (_source/ody-src/textes.ts). photo = image du site Ody (_assets/site-actuel/ody/<photo>.webp), associée au plat par Ody. indisponible = marqué indisponible sur Deliveroo. Les menus PDF en salle (ancienne source) restent transcrits dans content/_menus-pdf.json ; écarts listés dans verification.md.",
+  "source": {
+    "url": "https://raviolinordest.sites.ody.app/carte",
+    "releve": "04/12/2026",
+    "fichier": "_source/ody-src/carte.ts"
+  },
+  "a_confirmer": false,
+  "note": {
+    "fr": "Prix en euros · Les disponibilités peuvent varier selon l'adresse",
+    "en": "Prices in euros · Availability may vary by location"
+  },
+  "rubriques": [
+    {
+      "cle": "grilles",
+      "han": "煎",
+      "titre": "Raviolis grillés",
+      "titre_en": "Pan-fried dumplings",
+      "chapo": "Saisis à la poêle, le dessous doré et croustillant.",
+      "plats": [
+        {
+          "nom": "Raviolis grillés au porc, ciboulette, crevette - 猪肉韭菜虾仁",
+          "detail": "10 pièces",
+          "prix": "8,80",
+          "photo": "raviolis-epinard-macro"
+        },
+        {
+          "nom": "Raviolis grillés au porc et choux chinois - 猪肉白菜",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis grillés à l'agneau et aux oignons - 羊肉洋葱",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis grillés boeuf et aux oignons - 牛肉洋葱",
+          "detail": "10 pièces",
+          "prix": "8,80",
+          "photo": "table-verts-et-grilles"
+        },
+        {
+          "nom": "Raviolis grillés au bœuf et céleri - 牛肉芹菜",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis grillés au poulet, chou blanc et champignons - 鸡肉香菇白菜",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis grillés à la ciboulette, oeufs - 韭菜鸡蛋",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis grillés au tofu sec, champignons noirs et chou blanc - 豆腐干木耳白菜",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis grillés mixte - 混合口味",
+          "detail": "10 Pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Xiao Long Bao grillés au porc",
+          "prix": "11,00",
+          "photo": "xiaolongbao-plongee"
+        },
+        {
+          "nom": "Xiao Long Bao grillés au poulet",
+          "prix": "11,00"
+        }
+      ]
+    },
+    {
+      "cle": "vapeur",
+      "han": "蒸",
+      "titre": "Raviolis vapeur",
+      "titre_en": "Steamed dumplings",
+      "chapo": "Au panier de bambou, la pâte translucide.",
+      "plats": [
+        {
+          "nom": "Raviolis vapeur au porc, ciboulette, crevette",
+          "detail": "10 pièces",
+          "prix": "8,80",
+          "photo": "panier-ouvert-verts"
+        },
+        {
+          "nom": "Raviolis vapeur au porc et choux chinois",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis vapeur à l'agneau et aux oignons - 羊肉洋葱",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis vapeur au bœuf et oignon",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis vapeur au bœuf, céleri",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis vapeur au poulet, chou blanc, champignon",
+          "detail": "10 pièces",
+          "prix": "8,80",
+          "photo": "baguettes-ravioli-vert"
+        },
+        {
+          "nom": "Raviolis vapeur à la ciboulette, oeufs",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis vapeur au tofu sec, champignon noir, chou blanc - 豆腐干木耳白菜",
+          "detail": "10 pièces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Raviolis Vapeur mixte",
+          "detail": "10 pieces",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Xiao Long Bao brioché au porc",
+          "detail": "6 pièces",
+          "prix": "11,00",
+          "photo": "panier-xiaolongbao-lanterne"
+        },
+        {
+          "nom": "Xiao Long Bao brioché au Poulet",
+          "detail": "6 pièces",
+          "prix": "11,00"
+        }
+      ]
+    },
+    {
+      "cle": "soupes",
+      "han": "煮",
+      "titre": "Soupes",
+      "titre_en": "Soups",
+      "chapo": "Les raviolis servis dans leur bouillon.",
+      "plats": [
+        {
+          "nom": "Soupe de raviolis aux algues",
+          "prix": "12,00",
+          "photo": "soupe-pekinoise-bol-rouge"
+        },
+        {
+          "nom": "Soupe de raviolis au poulet",
+          "prix": "12,00"
+        },
+        {
+          "nom": "Soupe aux raviolis(10p) au Boeuf",
+          "prix": "12,00",
+          "photo": "bol-soupe-serveuse"
+        },
+        {
+          "nom": "Soupe au wontons(12 pièce)",
+          "prix": "11,00"
+        },
+        {
+          "nom": "Soupe d'algues et d'oeufs",
+          "prix": "3,50"
+        },
+        {
+          "nom": "Soupe végétarienne d'algues",
+          "prix": "3,20"
+        },
+        {
+          "nom": "Soupe d'algues et concombre",
+          "prix": "3,50"
+        },
+        {
+          "nom": "Soupe d'oeufs",
+          "prix": "3,20"
+        },
+        {
+          "nom": "Soupe de poulet",
+          "prix": "3,50"
+        },
+        {
+          "nom": "Soupe de Boeuf",
+          "prix": "3,50"
+        }
+      ]
+    },
+    {
+      "cle": "nouilles",
+      "han": "面",
+      "titre": "Nouilles",
+      "titre_en": "Noodles",
+      "plats": [
+        {
+          "nom": "Soupe de nouilles au bœuf",
+          "prix": "11,80",
+          "photo": "nouilles-crevettes"
+        },
+        {
+          "nom": "Nouilles en soupe au bœuf avec wonton",
+          "prix": "11,80"
+        },
+        {
+          "nom": "Nouilles sautés au bœuf",
+          "prix": "12,00",
+          "photo": "nouilles-biere-banquette",
+          "indisponible": true
+        },
+        {
+          "nom": "Nouilles sautés au poulet",
+          "prix": "12,00",
+          "indisponible": true
+        },
+        {
+          "nom": "Nouilles sautés au crevettes",
+          "prix": "13,00",
+          "indisponible": true
+        },
+        {
+          "nom": "Nouilles sautés végétarien",
+          "prix": "11,00",
+          "indisponible": true
+        }
+      ]
+    },
+    {
+      "cle": "salades",
+      "han": "小菜",
+      "titre": "Salades chinoises",
+      "titre_en": "Chinese salads",
+      "chapo": "Servies froides, à partager avant les raviolis.",
+      "plats": [
+        {
+          "nom": "Salade de Liangpi - 凉皮",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade d'algues - 凉拌海带丝",
+          "detail": "Algues Kelp",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade de pomme de terre - 凉拌土豆丝",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade de cacahuètes - 凉拌花生",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade de poulpe - 凉拌小鱿鱼",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade de concombre - 五香拍黄瓜",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade choux",
+          "prix": "5,00"
+        },
+        {
+          "nom": "Salade de bœuf aux épices - 五香牛肉",
+          "detail": "Viande de bœuf : entrecôte",
+          "prix": "6,00",
+          "photo": "poulet-champignons-noirs"
+        }
+      ]
+    },
+    {
+      "cle": "accompagnements",
+      "han": "搭配",
+      "titre": "Accompagnements",
+      "titre_en": "Sides",
+      "plats": [
+        {
+          "nom": "Riz Blanc",
+          "prix": "3,00",
+          "indisponible": true
+        },
+        {
+          "nom": "Riz sauté à la cantonaise",
+          "prix": "5,50",
+          "indisponible": true
+        },
+        {
+          "nom": "Sauce piquante",
+          "detail": "Épicé",
+          "prix": "0,20",
+          "photo": "beignet-sauce-chili"
+        }
+      ]
+    },
+    {
+      "cle": "desserts",
+      "han": "甜品",
+      "titre": "Desserts",
+      "titre_en": "Desserts",
+      "plats": [
+        {
+          "nom": "Mochi",
+          "detail": "Deux pièces",
+          "prix": "3,50"
+        },
+        {
+          "nom": "Perles de coco",
+          "detail": "Deux pièces",
+          "prix": "3,50"
+        },
+        {
+          "nom": "Gâteau trois couleurs",
+          "prix": "4,00",
+          "photo": "nougat-sesame-theiere"
+        }
+      ]
+    },
+    {
+      "cle": "surgeles",
+      "han": "冷冻",
+      "titre": "Raviolis surgelés",
+      "titre_en": "Frozen dumplings",
+      "chapo": "À emporter, pour les cuire chez soi.",
+      "plats": [
+        {
+          "nom": "Raviolis surgelés au porc, ciboulette, crevettes",
+          "detail": "20 Pièces.",
+          "prix": "9,90",
+          "photo": "paniers-empiles-eventail"
+        },
+        {
+          "nom": "Raviolis surgelés au porc, chou blanc",
+          "detail": "20 Pièces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Raviolis surgelés à l'agneau et aux oignons",
+          "detail": "20 pieces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Raviolis surgelés bœuf et oignons",
+          "detail": "20 Pièces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Raviolis surgelés au bœuf, céleri",
+          "detail": "20 Pièces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Raviolis surgelés au poulet, chou blanc, champignons",
+          "detail": "20 Pièces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Raviolis surgelés à la ciboulette et œufs",
+          "detail": "20 Pièces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Raviolis surgelés au tofu sec, champignons noirs, chou blanc",
+          "detail": "20 Pièces.",
+          "prix": "9,90"
+        },
+        {
+          "nom": "Xiao Long Bao surgelés - Porc",
+          "detail": "10 pièces. Farce : porc et ciboulettes",
+          "prix": "8,80"
+        },
+        {
+          "nom": "Xiao Long Bao surgelés - Poulet",
+          "detail": "10 pièces. Farce : poulet et maïs",
+          "prix": "8,80"
+        }
+      ]
+    },
+    {
+      "cle": "boissons",
+      "han": "飲料",
+      "titre": "Boissons",
+      "titre_en": "Drinks",
+      "plats": [
+        {
+          "nom": "Bière Tsingtao - 33cl",
+          "detail": "Bière chinoise",
+          "prix": "4,00"
+        },
+        {
+          "nom": "Bière Tsingtao - 64cl",
+          "detail": "Bière chinoise",
+          "prix": "7,00"
+        },
+        {
+          "nom": "Thé glacé au citron et miel - 50cl",
+          "detail": "Une boisson fraîche et désaltérante, alliant la douceur du miel à la fraîcheur acidulée du citron.",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Coca-Cola - 33cl",
+          "detail": "Canette",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Coca zero 33cl",
+          "detail": "canette",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Orangina - 33cl",
+          "detail": "Canette",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Oasis tropical 33cl",
+          "detail": "canette",
+          "prix": "3,00"
+        },
+        {
+          "nom": "San Pellegrino - 33cl",
+          "detail": "Canette",
+          "prix": "2,50"
+        },
+        {
+          "nom": "Evian - 50cl",
+          "detail": "Bouteille",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Lait de soja - 33cl",
+          "detail": "Canette",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Lait de coco - 33cl",
+          "detail": "Canette",
+          "prix": "3,00"
+        },
+        {
+          "nom": "Boisson aux plantes - 33cl",
+          "detail": "Canette",
+          "prix": "3,00"
+        }
+      ]
+    }
+  ],
+  "formules": [
+    {
+      "nom": "Déjeuner formule solo",
+      "detail": "1 entrée froide + 1 raviolis aux choix",
+      "prix": "12,50"
+    },
+    {
+      "nom": "Menu Duo",
+      "detail": "2 entrées froides + 3 raviolis aux choix",
+      "prix": "29,00"
+    }
+  ]
+}

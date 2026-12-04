@@ -1,0 +1,249 @@
+/* =============================================================================
+   Ravioli Nord-Est v2 : passe MOBILE (chargée en dernier).
+   Pensée pour le pouce : une colonne, sections serrées mais aérées, cibles ≥ 44 px,
+   textes ≥ 16 px pour le corps (≥ 14 px partout), choix d'adresse en feuille du bas.
+   Ne touche ni au film (film.css) ni à la transformation de #carte / .carte__plan.
+   ============================================================================= */
+
+/* ------------------------------------------------------------------ Nos adresses : pastilles + UN panneau
+   (tablette et mobile ; l'accordéon faisait défiler 1,5 à 2 écrans) */
+@media (max-width: 1100px) {
+  .adresses { padding-block: clamp(3.25rem, 2.6rem + 3vw, 5rem); }
+  .adresses .section__tete { margin-bottom: 1.4rem; gap: .7rem; }
+  .adresses__liste { display: flex; flex-wrap: wrap; gap: .5rem; row-gap: .5rem; }
+  .adresse, .adresse.is-ouverte { display: contents; }
+  .adresse__h { order: 0; flex: 0 1 auto; min-width: 0; }
+  .adresse__choix {
+    display: inline-flex; align-items: center; gap: .45rem; width: auto;
+    min-height: 46px; padding: .5rem 1.05rem; border-radius: 999px;
+    background: var(--papier-2); color: var(--encre);
+  }
+  .adresse__num { font-size: 1rem; }
+  .adresse__nom { font-size: 1.1875rem; line-height: 1.1; white-space: nowrap; }
+  .adresse__depuis, .adresse__resume, .adresse__signe { display: none; }
+  .adresse.is-ouverte .adresse__choix { background: var(--encre); color: var(--papier); box-shadow: 0 8px 18px -10px rgba(35, 23, 15, .6); }
+  .adresse__panneau { order: 1; flex: 1 0 100%; margin-top: .45rem; }
+  .adresse:not(.is-ouverte) .adresse__panneau { display: none; }
+  .adresse.is-ouverte .adresse__panneau { display: grid; }
+  .adresse__titre { display: block; font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.4rem); }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .adresse__panneau { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+}
+@media (max-width: 760px) {
+  .adresse__choix { padding: .45rem .95rem; gap: .4rem; }
+  .adresse__nom { font-size: 1.125rem; }
+  .adresse__panneau { padding: .7rem .7rem 1rem; gap: .85rem; border-radius: 20px; }
+  .adresse__visuel { border-radius: 13px; }
+  .adresse__photo { aspect-ratio: 16 / 7; }
+  .adresse__arr { height: 5.25rem; padding: .7rem 1rem; }
+  .adresse__arr-n { font-size: 3.6rem; }
+  .adresse__infos { padding-inline: .3rem; gap: .2rem 1rem; }
+  .adresse__infos dt { font-size: .875rem; margin-bottom: 0; }
+  .adresse__infos .adr, .adresse__infos .tel { min-height: 44px; display: flex; flex-direction: column; justify-content: center; }
+  .adresse__texte { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.25rem; row-gap: .5rem; padding-inline: .3rem; }
+  .adresse__texte > :not(.adresse__carte):not(.adresse__suite) { flex: 1 0 100%; }
+  .adresse__titre { display: none; }   /* le nom est sur la pastille juste au-dessus */
+  .adresse__accroche { font-size: 1.125rem; }
+  .actions--liste { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .actions--liste .btn { flex: 1 1 auto; }
+  .adresse__suite { margin-top: 0; }
+}
+
+/* ------------------------------------------------------------------ Carte de Paris (fin du film), mobile :
+   fiches de même hauteur, infos cliquables au pouce, boutons sur une ligne quand ça tient */
+@media (max-width: 760px), (max-width: 1100px) and (orientation: portrait) {
+  .fiches, .fiches.fiches--plan, .fiches.fiches--cote { align-items: stretch; }
+  .fiche { grid-template-rows: auto auto auto auto 1fr; }
+  .fiche .actions--fiche { align-self: end; }
+  .fiche__infos { grid-template-columns: minmax(0, 1fr) auto; column-gap: .8rem; align-items: center; gap: 0 .8rem; }
+  .fiche__infos .adr, .fiche__infos .tel { min-height: 44px; display: flex; align-items: center; }
+  .fiche__infos .adr { display: block; padding-block: .55rem; line-height: 1.3; }
+  .fiche__infos .adr span { display: block; }
+  .fiche__infos .adr span:first-child::after { content: none; }
+  .fiche .actions--fiche { display: flex; flex-wrap: wrap; }
+  .fiche .actions--fiche .btn { flex: 1 1 auto; }
+  /* « La carte » est la même pour les cinq adresses : un bouton de moins dans chaque fiche */
+  .fiche .actions--fiche .btn[href="#la-carte"] { display: none; }
+  .fiche__accroche { -webkit-line-clamp: 1; line-clamp: 1; }
+}
+
+/* ------------------------------------------------------------------ Barre fixe, toujours visible (demande cliente)
+   Mobile : opaque (pas de flou : un backdrop-filter sur l'en-tête fixe casse le menu sur iOS),
+   ancrée en `top` (aucun saut quand la barre d'adresse iOS bouge). --nav-bas = bas de la pilule. */
+:root { --nav-bas: calc(max(16px, env(safe-area-inset-top)) + 62px); }
+@media (max-width: 860px) {
+  :root { --nav-bas: calc(max(16px, env(safe-area-inset-top)) + 60px); }
+  .nav, .menu-ouvert .nav, body.film-en-cours .nav { background: var(--papier); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (max-width: 480px) {
+  :root { --nav-bas: calc(max(12px, env(safe-area-inset-top)) + 60px); }
+}
+/* Ancres : le titre de section s'arrête sous la barre (Lenis lit scroll-margin-top) */
+#adresses, #maison, #plats, #la-carte, #faq, #reserver { scroll-margin-top: max(0px, calc(var(--nav-bas) + 1.25rem - 3.25rem)); }
+/* Carte de Paris plein écran : l'en-tête et les fiches commencent sous la barre (encoche comprise) */
+@media (max-width: 760px), (max-width: 1100px) and (orientation: portrait) {
+  .carte { padding-top: calc(var(--nav-bas) + .6rem); }
+}
+@media (max-width: 760px) and (max-height: 700px) {
+  .carte { padding-top: calc(var(--nav-bas) + .35rem); }
+}
+
+/* Sélecteur de langue : prêt pour 3 boutons (FR / EN / 中文) */
+.langues button[data-lang="zh"] { font-family: var(--zh); font-weight: 700; letter-spacing: .02em; }
+.langues--grand { flex-wrap: nowrap; }
+
+/* ------------------------------------------------------------------ Cibles tactiles (tablette et téléphone) */
+@media (max-width: 1100px) {
+  .nav__logo { min-height: 44px; display: flex; align-items: center; }
+  .adresse__infos .adr, .adresse__infos .tel { min-height: 44px; display: flex; flex-direction: column; justify-content: center; }
+  .f-adr__lieu { min-height: 44px; align-items: center; }
+  .f-adr__tel { min-height: 44px; align-items: center; margin-top: 0; }
+  .footer__liens a, .footer__liens button { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; padding-block: 0; }
+  .footer__liens { gap: 0; }
+  .footer__bas .lien, .footer__ody { min-height: 44px; display: inline-flex; align-items: center; }
+  .footer__bas { padding-block: .5rem calc(.5rem + env(safe-area-inset-bottom)); }
+}
+
+/* ------------------------------------------------------------------ Rythme général (téléphone) */
+@media (max-width: 760px) {
+  :root { --marge: 1.25rem; }
+  .titre-section { font-size: clamp(2.3rem, 1.6rem + 3.4vw, 2.8rem); line-height: 1.04; }
+  .chapeau { font-size: 1.125rem; }
+
+  /* La maison : photo en paysage, chiffres en registre compact */
+  .maison { padding: 3.5rem var(--marge) 2.75rem; gap: 2.25rem; }
+  .maison__visuel { width: 100%; max-width: none; }
+  .maison__photo img { aspect-ratio: 4 / 3; }
+  .maison__vignette { width: 34%; right: -2%; bottom: -9%; }
+  .deco--lanterne { width: 52px; top: -1.9rem; right: 8%; }
+  .maison__texte { gap: .95rem; }
+  .maison__lead { font-size: 1.375rem; line-height: 1.32; }
+  .maison__corps { font-size: 1.0625rem; }
+  .maison__citation { padding: .95rem 1.1rem; }
+  .maison__citation p { font-size: 1.25rem; }
+  /* Chiffres : grille sans défilement horizontal (styles dans sections.css) */
+
+  /* Nos plats, formules, La carte, FAQ : même rythme serré (contenu géré par sections.css) */
+  .plats { padding-block: 3.5rem 2.5rem; }
+  .plats .section__tete { margin-bottom: .75rem; }
+  .midi { margin-top: 2.75rem; }
+  .midi .etiquette { letter-spacing: .12em; }
+  .lc { padding-block: 3.5rem 3rem; }
+  .lc__tete { margin-bottom: 1.5rem; }
+  .faq { padding-block: 3.5rem 3rem; gap: 1.5rem; }
+
+  /* Galerie : moins de vide sous le ruban */
+  .galerie { padding: 2.5rem 0 2.25rem; }
+  .galerie__tete { margin-bottom: 1.25rem; }
+  .galerie__titre { font-size: 2.1rem; }
+  /* Largeurs plafonnées : les photos (380/760 px) ne sont jamais agrandies, même en @3 */
+  .galerie__item { width: min(60vw, 240px); }
+  .galerie__item--1 { width: min(64vw, 253px); margin-top: 1.25rem; }
+  .galerie__item--2 { margin-top: .5rem; }
+  .galerie__item--3 { width: min(54vw, 220px); margin-top: 2rem; }
+
+  /* Réservation : le final. Titre très grand, puis la photo en plein cadre ; « une table. » est posée
+     sur une languette de papier qui mord sur le coin de la photo (encoche aux coins doux, jamais de texte
+     à même la photo). Un seul bouton plein, la carte en lien. Le 饺 en filigrane en haut à droite. */
+  .resa {
+    padding-block: 3.25rem 3.5rem; gap: 0; grid-template-columns: minmax(0, 1fr);
+    background: linear-gradient(180deg, var(--papier) 0%, var(--papier) 62%, var(--papier-2) 100%);
+  }
+  .resa__corps { display: contents; }
+  .resa .etiquette { order: 1; margin-bottom: 1rem; }
+  .resa__titre {
+    order: 2; position: relative; z-index: 2; margin-bottom: -1.55rem;
+    font-size: clamp(2.75rem, 1.2rem + 7.4vw, 3.5rem); line-height: 1; letter-spacing: -.03em;
+  }
+  .resa__titre em {
+    display: block; width: fit-content; max-width: 100%; margin-top: .06em;
+    padding: .04em .3em .12em 0; border-radius: 0 0 20px 0; background: var(--papier);
+  }
+  html[lang="zh-Hans"] .resa__titre { font-size: clamp(2.5rem, 1.2rem + 6.2vw, 3rem); line-height: 1.15; }
+  .resa__photo { order: 3; width: 100%; max-width: none; justify-self: stretch; box-shadow: 0 28px 50px -34px rgba(74, 38, 12, .6); }
+  .resa__photo img { aspect-ratio: 4 / 5; scale: 1.1; }
+  .resa__actions {
+    order: 4; display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; gap: .35rem; margin-top: 1.6rem;
+  }
+  .resa__actions .btn--rouge { width: 100%; min-height: 46px; max-height: 46px; padding-block: 0; font-size: 1.0625rem; }
+  .resa__actions .btn--ligne {
+    justify-self: start; min-height: 44px; padding: 0 .1rem; border: 0; border-radius: 0; background: none;
+    box-shadow: none; color: var(--laque-2); font-size: 1.0625rem;
+    text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .32em;
+  }
+  .resa__actions .btn--ligne:hover { background: none; color: var(--laque); }
+  .resa__note { order: 5; margin-top: .4rem; font-size: 1rem; color: var(--encre-2); }
+  .resa__zh { font-size: 13.5rem; top: 1.25rem; right: -2.75rem; bottom: auto; margin-top: 0; opacity: .065; }
+
+  /* Footer : se lit en 5 s. 1. marque ; 2. une carte par adresse (quartier, adresse → Maps, Appeler) ;
+     3. liens utiles (Réserver, liens, réseaux en pastilles) ; 4. bas de page.
+     Couleurs AA : crème sur laque, or seulement sur rouge profond (5,6:1) ou en icône. */
+  .footer { padding-top: 2.75rem; }
+  .footer__haut { gap: 2.6rem; padding-bottom: 2.75rem; }
+  .footer__logo { width: 196px; padding: 13px 18px; }
+  .footer__phrase { margin-top: 1.1rem; max-width: 30ch; font-size: 1.0625rem; line-height: 1.55; }
+  .footer__h {
+    display: flex; align-items: center; gap: .7rem; margin-bottom: 1rem;
+    font: 600 .9375rem/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: #FFF3E6;
+  }
+  .footer__h::before { content: ''; flex: none; width: .5rem; height: .5rem; border-radius: 1px; background: var(--or); transform: rotate(45deg); }
+  .f-adr { grid-template-columns: minmax(0, 1fr); gap: .85rem; }
+  .f-adr__item { padding: 1rem 1rem .95rem 1.1rem; border-radius: 16px; background: var(--laque-2); box-shadow: 0 16px 30px -24px rgba(40, 4, 4, .9); }
+  .f-adr__tete { justify-content: space-between; align-items: baseline; gap: .2rem .8rem; margin-bottom: .1rem; }
+  .f-adr__nom { font: 500 clamp(1.4rem, 1.05rem + 1.65vw, 1.6rem)/1.15 var(--serif); letter-spacing: -.005em; }
+  .f-adr__arr { color: var(--or); font-size: .9375rem; letter-spacing: .06em; text-transform: none; }
+  .f-adr__lieu { min-height: 52px; align-items: center; gap: .75rem; padding-block: .3rem; font-size: 1.0625rem; line-height: 1.4; }
+  .f-adr__tel {
+    min-height: 48px; align-items: center; gap: .75rem; margin-top: .4rem; padding: 0 1.1rem 0 1rem;
+    border-radius: 999px; background: rgba(255, 243, 230, .12); font-size: 1.0625rem; line-height: 1.2;
+  }
+  .f-adr__appel { display: block; margin-left: auto; font: 600 .875rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+  .f-adr .f-ico { width: 1.25rem; height: 1.25rem; margin-top: 0; }
+  .f-adr__tel:active { background: rgba(255, 243, 230, .2); }
+  .footer__haut > .footer__col { grid-row: auto; grid-column: 1 / -1; }
+  .footer__liens { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+  .footer__liens a, .footer__liens button { min-height: 48px; min-width: 44px; display: inline-flex; align-items: center; padding-block: 0; font-size: 1.0625rem; }
+  .footer__liens li { order: 2; }
+  .footer__liens li:nth-child(4), .footer__liens li:nth-child(5) { order: 1; } /* La carte, Questions fréquentes d'abord */
+  .footer__liens .footer__resa { order: 0; flex: 1 0 100%; margin-bottom: .55rem; }
+  .footer__liens .footer__resa-btn {
+    min-height: 46px; padding: 0 1.75rem; justify-content: center; border-radius: 999px;
+    background: #FFF8EE; color: var(--laque); font-weight: 600; box-shadow: 0 12px 24px -14px rgba(40, 4, 4, .8);
+  }
+  .footer__liens .footer__resa-btn:hover { color: var(--laque-2); }
+  .footer__reseaux { gap: .6rem; }
+  .footer__reseaux .f-res { min-height: 46px; gap: .55rem; padding: 0 1.15rem 0 .95rem; border-radius: 999px; background: var(--laque-2); }
+  .footer__reseaux .f-ico { width: 1.15rem; height: 1.15rem; }
+  .footer__bas { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0 1.6rem; padding-block: .75rem calc(.75rem + env(safe-area-inset-bottom)); }
+  .footer__bas p { flex: 1 0 100%; padding-block: .55rem .15rem; }
+  .footer__bas .lien, .footer__ody { min-height: 44px; display: inline-flex; align-items: center; }
+
+  /* Fenêtres de choix (Réserver, mentions) : feuille du bas, au pouce */
+  dialog.choix[open] { place-items: end stretch; }
+  dialog.choix .choix__boite {
+    width: 100%; max-width: none; max-height: min(88svh, calc(100% - 2.5rem));
+    border-radius: 26px 26px 0 0; gap: .75rem;
+    padding: 1.35rem var(--marge) calc(1.25rem + env(safe-area-inset-bottom));
+  }
+  .choix__boite::before {
+    content: ''; justify-self: center; width: 42px; height: 5px; border-radius: 3px;
+    background: rgba(35, 23, 15, .16); margin: -.55rem 0 .1rem;
+  }
+  .choix__fermer { top: .6rem; right: .6rem; }
+  .choix__titre { font-size: 1.6rem; }
+  .choix__liste { gap: .4rem; margin-top: 0; }
+  .choix__item {
+    grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'nom cta' 'adr cta';
+    row-gap: .1rem; column-gap: .8rem; min-height: 64px; padding: .7rem .95rem;
+  }
+  .choix__cta { margin-top: 0; text-align: right; }
+  .choix__nom { font-size: 1.2rem; }
+}
+
+/* Demande cliente : pas de section « Nos adresses » sur mobile. La carte de Paris (fin du film)
+   et son carrousel de fiches donnent déjà adresse, téléphone et boutons de chaque restaurant.
+   Les liens #adresses y mènent (js/main.js). */
+@media (max-width: 760px) {
+  #adresses { display: none; }
+}

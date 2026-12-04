@@ -1,0 +1,195 @@
+/* =============================================================================
+   Le film (scrollytelling) : écran de chargement, scène épinglée, textes,
+   version sans animation. Moteur : js/film.js
+   ============================================================================= */
+
+/* ------------------------------------------------------------------ Écran de chargement */
+.loader {
+  position: fixed; inset: 0; z-index: 400;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.1rem;
+  background: var(--film);
+  clip-path: inset(0 0 0 0);
+}
+.loader__ravioli { width: clamp(132px, 12vw, 180px); }
+.ravioli { width: 100%; height: auto; overflow: visible; }
+.ravioli__ombre { fill: rgba(35, 23, 15, .08); }
+.ravioli__bas { fill: #EED6AE; stroke: none; } /* dessous doré (grillé), à l'intérieur du croissant */
+.ravioli__haut { fill: #FBF1DE; stroke: var(--encre); stroke-width: 2; stroke-linejoin: round; }
+.ravioli__plis { fill: none; stroke: var(--laque); stroke-width: 2.4; stroke-linecap: round; }
+.loader__pct {
+  display: flex; align-items: baseline; justify-content: center; gap: .08em; min-width: 4ch;
+  font: 500 clamp(2.4rem, 1.9rem + 1.6vw, 3.4rem)/1 var(--serif);
+  font-variant-numeric: lining-nums tabular-nums; font-variation-settings: 'opsz' 72;
+  color: var(--encre);
+}
+.loader__pct small { font-size: .42em; font-family: var(--sans); font-weight: 600; color: var(--laque); }
+.loader__label {
+  font: 600 .875rem/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--encre-2);
+}
+.loader__label [lang="zh-Hans"] { letter-spacing: .2em; color: var(--laque); }
+/* masques : le pourcentage et la légende glissent vers le haut à la sortie */
+.loader__pct, .loader__label { clip-path: inset(-.1em -.3em -.1em -.3em); }
+.loader__pct > *, .loader__label > * { display: inline-block; }
+/* 东北饺子王 en grand, vertical, sur le côté : chaque caractère monte d'un masque au fil du chargement */
+.loader__nom {
+  position: absolute; right: clamp(1.25rem, 5vw, 5.5rem); top: 50%; translate: 0 -50%;
+  display: flex; flex-direction: column; gap: .04em;
+  font: 700 clamp(2.6rem, 1.6rem + 4.2vw, 6.4rem)/1 var(--zh); color: var(--laque);
+  pointer-events: none; user-select: none;
+}
+.loader__nom span { display: block; overflow: clip; }
+.loader__nom i { display: block; font-style: normal; transform: translateY(105%); }
+@media (max-width: 760px) {
+  .loader__nom { right: 1rem; top: auto; bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px)); translate: none; font-size: 2.1rem; opacity: .9; }
+}
+
+/* Ouverture : la barre de navigation attend sous l'écran de chargement (film.js l'anime ensuite).
+   Sans JS ou en mouvement réduit, is-loading est retiré tout de suite : rien ne reste caché. */
+body.is-loading .nav { opacity: 0; }
+html.intro .nav { transition: none; }
+
+/* ------------------------------------------------------------------ Scène épinglée */
+.histoire { position: relative; background: var(--film); }
+.scene-stage {
+  position: relative;
+  height: 100vh; height: 100svh;
+  background: var(--film);
+}
+
+/* Le film, bord à bord. Le cadre porte la transition (réduction + coins arrondis). */
+.film-cadre {
+  position: absolute; inset: 0; z-index: 1;
+  overflow: hidden; background: var(--film);
+  transform-origin: 50% 50%;
+}
+.film { display: block; width: 100%; height: 100%; }
+
+/* Textes des scènes : carte crème nette, compacte, en bas à gauche (aucun flou, aucun voile) */
+.scenes { position: absolute; inset: 0; z-index: 3; pointer-events: none; overflow: clip; }
+.scene { position: absolute; inset: 0; opacity: 0; }
+.scene.est-active .btn { pointer-events: auto; }
+.scene__carte {
+  position: absolute; left: var(--marge); bottom: max(8vh, 2rem); bottom: max(8svh, 2rem);
+  width: min(32rem, calc(100% - 2 * var(--marge)));
+  display: flex; flex-direction: column; align-items: flex-start; gap: .7rem;
+  padding: clamp(1.25rem, .9rem + 1vw, 1.9rem) clamp(1.35rem, 1rem + 1.1vw, 2.1rem);
+  background: rgba(246, 239, 227, .94);
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(35, 23, 15, .06), 0 14px 38px -14px rgba(35, 23, 15, .22);
+}
+.scene__num { font-variant-numeric: tabular-nums; }
+.scene__titre {
+  font: 500 clamp(2.1rem, 1.2rem + 1.9vw, 3.5rem)/1.04 var(--serif);
+  letter-spacing: -.015em; font-variation-settings: 'opsz' 96;
+  color: var(--encre); text-wrap: balance;
+}
+.scene__texte {
+  font-size: clamp(1.125rem, 1.02rem + .22vw, 1.25rem); line-height: 1.5;
+  color: var(--encre-2); text-wrap: pretty;
+}
+/* Révélation par lignes qui montent d'un masque : un peu d'air pour les jambages */
+.scene .ligne-mask { padding-bottom: .1em; margin-bottom: -.1em; }
+.scene__carte .btn { margin-top: .4rem; }
+
+/* Grand caractère chinois : sceau rouge plein sur pastille crème, vertical, côté droit */
+.scene__zh {
+  --zh-t: calc(30vh / (var(--n, 2) + .75)); --zh-t: calc(30svh / (var(--n, 2) + .75));
+  position: absolute; right: var(--marge); top: 0; bottom: 0; margin: auto 0; height: fit-content;
+  writing-mode: vertical-rl; text-orientation: upright;
+  font: 700 min(var(--zh-t), 6.5rem)/1 var(--zh);
+  letter-spacing: .06em;
+  padding: .32em .2em .26em;
+  color: #F6EFE3; background: var(--laque);
+  border-radius: 12px;
+  box-shadow: 0 0 0 clamp(6px, .55vw, 9px) rgba(246, 239, 227, .94), 0 16px 36px -16px rgba(35, 23, 15, .35);
+  user-select: none;
+}
+
+/* Indication « Faites défiler » */
+.film__defiler {
+  position: absolute; z-index: 3; left: 50%; bottom: clamp(1rem, 3vh, 2rem); translate: -50% 0;
+  display: flex; flex-direction: column; align-items: center; gap: .65rem;
+  padding: .7rem 1rem .8rem; border-radius: 14px; background: rgba(246, 239, 227, .94);
+  font: 600 .875rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--encre-2);
+  pointer-events: none; transition: opacity .6s var(--ease);
+}
+.film__defiler i { position: relative; width: 1.5px; height: 2rem; overflow: hidden; background: rgba(35, 23, 15, .14); border-radius: 2px; }
+.film__defiler i::after {
+  content: ''; position: absolute; inset: 0; background: var(--laque); transform-origin: top;
+  animation: defiler 2.2s var(--ease) infinite;
+}
+@keyframes defiler { 0% { transform: scaleY(0); } 45% { transform: scaleY(1); transform-origin: top; } 46% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+.film__defiler.est-cache, body.is-loading .film__defiler { opacity: 0; visibility: hidden; transition: opacity .4s var(--ease), visibility 0s .4s; }
+/* Animations à l'arrêt quand elles ne se voient pas : une animation CSS qui tourne, même
+   invisible, relance style et mise en couches à chaque image (≈ 5 ms par image à CPU ×4 sur
+   mobile). Indication de défilement cachée ; carte cachée (inerte) pendant le film. */
+.film__defiler.est-cache i::after { animation-play-state: paused; }
+.scene .insec { white-space: nowrap; }
+#carte[inert], #carte[inert] * { animation-play-state: paused !important; }
+/* le texte de la 1re scène occupe le bas à gauche : l'indication passe à droite sur grand écran */
+@media (min-width: 901px) { .film__defiler { left: auto; right: var(--marge); translate: none; } }
+
+/* Pendant le film (classe posée par film.js) : le grain en mode de fusion et le flou
+   d'arrière-plan de la navigation seraient recomposés à chaque image sur un GPU intégré.
+   Navigation en aplat crème presque opaque à la place, grain masqué (invisible sur l'image). */
+body.film-en-cours .grain { display: none; }
+body.film-en-cours .nav { -webkit-backdrop-filter: none; backdrop-filter: none; background-color: rgba(246, 239, 227, .95); }
+
+/* La carte de Paris prend la place du film à la fin (position et intérieur : carte.css) */
+.scene-stage > .carte { z-index: 4; }
+body.is-loading .scene-stage > .carte { visibility: hidden; }
+
+/* Écrans bas (téléphone en paysage, petites fenêtres) : carte de texte plus compacte */
+@media (max-height: 560px) and (orientation: landscape) {
+  .scene__carte { bottom: max(5vh, 1rem); gap: .45rem; width: min(26rem, calc(100% - 2 * var(--marge))); padding: 1rem 1.2rem; }
+  .scene__titre { font-size: clamp(1.6rem, 1rem + 4vh, 2.3rem); }
+  .scene__texte { font-size: 1rem; line-height: 1.42; }
+  .scene__zh { display: none; }
+  .film__defiler { display: none; }
+}
+
+/* ------------------------------------------------------------------ Mobile portrait :
+   le film couvre tout l'écran (jeu m, cadrage « cover »), la carte de texte est posée en
+   bas, compacte. Hauteur = 100lvh (grande fenêtre) : la scène ne change pas de taille
+   quand la barre d'adresse se replie (pas de saut) ; la carte de texte est remontée de
+   la hauteur de cette barre (100lvh - 100svh) pour rester visible quand elle est affichée. */
+@media (max-width: 760px) and (orientation: portrait) {
+  .scene-stage { height: 100vh; height: 100lvh; }
+  .film-cadre { inset: 0; }
+  .scene__carte {
+    left: .75rem; right: .75rem; width: auto; top: auto;
+    bottom: calc(.75rem + env(safe-area-inset-bottom, 0px));
+    bottom: calc(100lvh - 100svh + .75rem + env(safe-area-inset-bottom, 0px));
+    gap: .4rem; padding: 1rem 1.15rem 1.1rem;
+    background: rgba(246, 239, 227, .93); border-radius: 16px;
+    box-shadow: 0 10px 30px -12px rgba(35, 23, 15, .3);
+  }
+  .scene__titre { font-size: clamp(1.6rem, 1.1rem + 2.4vw, 2.05rem); line-height: 1.06; }
+  .scene__texte { font-size: 1rem; line-height: 1.42; }
+  .scene__carte .btn { margin-top: .2rem; min-height: 46px; }
+  .scene__zh { display: none; }
+  /* indication de défilement en haut, sous la navigation (le bas est pris par la carte) */
+  .film__defiler { top: calc(84px + env(safe-area-inset-top, 0px)); bottom: auto; gap: .4rem; padding: .5rem .75rem .6rem; }
+  .film__defiler i { height: 1.2rem; }
+}
+}
+
+/* ------------------------------------------------------------------ Sans animation (prefers-reduced-motion) */
+.reduit .scene-stage { height: auto; background: var(--film); }
+.reduit .film-cadre, .reduit .scenes, .reduit .film__defiler { display: none; }
+.reduit .scene-stage > .carte { position: relative; inset: auto; opacity: 1; visibility: visible; }
+
+.histoire-fixe { padding: var(--section) var(--marge) calc(var(--section) * .6); background: var(--film); }
+.hf { max-width: var(--largeur); margin: 0 auto; display: grid; gap: clamp(3rem, 2rem + 4vw, 6rem); }
+.hf__scene { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1.5rem, 1rem + 3vw, 4.5rem); align-items: center; }
+.hf__scene:nth-child(even) .hf__img { order: 2; }
+.hf__img img { width: 100%; height: auto; border-radius: var(--rayon); }
+.hf__texte, .hf__fin { display: grid; gap: .9rem; justify-items: start; }
+.hf__titre { font: 500 clamp(2rem, 1.35rem + 2.2vw, 3.6rem)/1.04 var(--serif); letter-spacing: -.015em; font-variation-settings: 'opsz' 96; text-wrap: balance; }
+.hf__para { font-size: var(--t-chapeau); line-height: 1.55; color: var(--encre-2); max-width: 32rem; }
+.hf__fin { max-width: var(--largeur); margin: clamp(4rem, 3rem + 4vw, 7rem) auto 0; }
+.hf__fin .btn { margin-top: .5rem; }
+@media (max-width: 760px) {
+  .hf__scene { grid-template-columns: 1fr; }
+  .hf__scene:nth-child(even) .hf__img { order: 0; }
+}

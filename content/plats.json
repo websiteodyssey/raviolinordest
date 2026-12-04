@@ -1,0 +1,151 @@
+{
+  "_lisezmoi": "Plats et prix de la section « Nos plats ». Prix = carte du site Ody (content/carte.json, choix de la cliente, relevé du 04/12/2026). Prix confirmés par la cliente (la carte Ody fait foi) : a_confirmer = false (true réafficherait PRIX À CONFIRMER). photo = img/plats/<photo> (carré, même photo que celle que la carte Ody associe au plat, depuis l’original Webflow). Grillés/vapeur : 8,80 € les 10 ; soupe de raviolis 12,00 € ; Xiao Long Bao 11,00 € ; nouilles « dès 11,00 € » = Nouilles sautés végétarien 11,00 € (soupe de nouilles au bœuf 11,80 €) ; raviolis surgelés 9,90 € les 20 (« 20 Pièces. »). Chinois : bloc « zh-Hans » (le champ « zh » est le nom chinois court affiché à côté du nom FR/EN).",
+  "a_confirmer": false,
+  "titre_zh": "招牌菜",
+  "plats": [
+    {
+      "cle": "grilles",
+      "zh": "锅贴",
+      "pastille": "煎",
+      "fr": {
+        "nom": "Raviolis grillés",
+        "desc": "Dix pièces, saisies à la poêle, le dessous doré.",
+        "prix": "8,80 €",
+        "unite": "les 10"
+      },
+      "en": {
+        "nom": "Pan-fried dumplings",
+        "desc": "Ten pieces, seared in the pan, golden underneath.",
+        "prix": "€8.80",
+        "unite": "for 10"
+      },
+      "zh-Hans": {
+        "nom": "煎饺",
+        "desc": "十个一份，下锅煎制，底面金黄。",
+        "prix": "8,80 €",
+        "unite": "10个"
+      },
+      "photo": "plat-grilles"
+    },
+    {
+      "cle": "vapeur",
+      "zh": "蒸饺",
+      "pastille": "蒸",
+      "fr": {
+        "nom": "Raviolis vapeur",
+        "desc": "Dix pièces, au panier de bambou.",
+        "prix": "8,80 €",
+        "unite": "les 10"
+      },
+      "en": {
+        "nom": "Steamed dumplings",
+        "desc": "Ten pieces, in the bamboo basket.",
+        "prix": "€8.80",
+        "unite": "for 10"
+      },
+      "zh-Hans": {
+        "nom": "蒸饺",
+        "desc": "十个一份，竹笼蒸制。",
+        "prix": "8,80 €",
+        "unite": "10个"
+      },
+      "photo": "plat-vapeur"
+    },
+    {
+      "cle": "soupe",
+      "zh": "汤饺",
+      "pastille": "汤",
+      "fr": {
+        "nom": "Soupe de raviolis",
+        "desc": "Dix raviolis servis dans leur bouillon.",
+        "prix": "12,00 €",
+        "unite": "le bol"
+      },
+      "en": {
+        "nom": "Dumpling soup",
+        "desc": "Ten dumplings served in their broth.",
+        "prix": "€12.00",
+        "unite": "per bowl"
+      },
+      "zh-Hans": {
+        "nom": "汤饺",
+        "desc": "十个饺子，连汤上桌。",
+        "prix": "12,00 €",
+        "unite": "一碗"
+      },
+      "photo": "plat-soupe"
+    },
+    {
+      "cle": "xiaolongbao",
+      "zh": "小笼包",
+      "pastille": "笼",
+      "fr": {
+        "nom": "Xiao Long Bao",
+        "desc": "Grillés, ou briochés à la vapeur (six pièces).",
+        "prix": "11,00 €",
+        "unite": ""
+      },
+      "en": {
+        "nom": "Xiao Long Bao",
+        "desc": "Pan-fried, or steamed brioche-style (six pieces).",
+        "prix": "€11.00",
+        "unite": ""
+      },
+      "zh-Hans": {
+        "nom": "小笼包",
+        "desc": "煎制，或发面蒸制（6个）。",
+        "prix": "11,00 €",
+        "unite": ""
+      },
+      "photo": "plat-xiaolongbao"
+    },
+    {
+      "cle": "nouilles",
+      "zh": "面",
+      "pastille": "面",
+      "fr": {
+        "nom": "Nouilles",
+        "desc": "En soupe au bœuf, ou sautées.",
+        "prix": "dès 11,00 €",
+        "unite": ""
+      },
+      "en": {
+        "nom": "Noodles",
+        "desc": "In beef broth, or stir-fried.",
+        "prix": "from €11.00",
+        "unite": ""
+      },
+      "zh-Hans": {
+        "nom": "面条",
+        "desc": "牛肉汤面，或炒面。",
+        "prix": "11,00 € 起",
+        "unite": ""
+      },
+      "photo": "plat-nouilles"
+    },
+    {
+      "cle": "surgeles",
+      "zh": "冷冻饺子",
+      "pastille": "冻",
+      "fr": {
+        "nom": "Raviolis surgelés",
+        "desc": "Vingt pièces à emporter, pour les cuire chez soi.",
+        "prix": "9,90 €",
+        "unite": "les 20"
+      },
+      "en": {
+        "nom": "Frozen dumplings",
+        "desc": "Twenty pieces to take away and cook at home.",
+        "prix": "€9.90",
+        "unite": "for 20"
+      },
+      "zh-Hans": {
+        "nom": "速冻饺子",
+        "desc": "二十个一份，打包带走，回家现煮。",
+        "prix": "9,90 €",
+        "unite": "20个"
+      },
+      "photo": "plat-surgeles"
+    }
+  ]
+}

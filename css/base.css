@@ -1,0 +1,185 @@
+/* =============================================================================
+   Ravioli Nord-Est v2 : socle (polices, couleurs, typo, boutons, étiquettes).
+   Les modules ont chacun leur feuille : film.css, carte.css, sections.css.
+   ============================================================================= */
+
+@font-face { font-family: 'Bodoni Moda'; src: url(../fonts/bodoni-moda-latin-opsz-normal.woff2) format('woff2'); font-weight: 400 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Bodoni Moda'; src: url(../fonts/bodoni-moda-latin-ext-opsz-normal.woff2) format('woff2'); font-weight: 400 900; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Bodoni Moda'; src: url(../fonts/bodoni-moda-latin-opsz-italic.woff2) format('woff2'); font-weight: 400 900; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Bodoni Moda'; src: url(../fonts/bodoni-moda-latin-ext-opsz-italic.woff2) format('woff2'); font-weight: 400 900; font-style: italic; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'DM Sans'; src: url(../fonts/dm-sans-latin-opsz-normal.woff2) format('woff2'); font-weight: 100 1000; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; src: url(../fonts/dm-sans-latin-ext-opsz-normal.woff2) format('woff2'); font-weight: 100 1000; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'Noto Serif SC'; src: url(../fonts/noto-serif-sc-500.woff2) format('woff2'); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: 'Noto Serif SC'; src: url(../fonts/noto-serif-sc-700.woff2) format('woff2'); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: 'Noto Serif SC'; src: url(../fonts/noto-serif-sc-900.woff2) format('woff2'); font-weight: 900; font-display: swap; }
+/* Version pleine (tous les caractères, dont les textes chinois) : chargée seulement en chinois (css/sections.css, html[lang="zh-Hans"]). */
+@font-face { font-family: 'Noto Serif SC Plein'; src: url(../fonts/noto-serif-sc-plein-500.woff2) format('woff2'); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: 'Noto Serif SC Plein'; src: url(../fonts/noto-serif-sc-plein-700.woff2) format('woff2'); font-weight: 700 900; font-display: swap; }
+
+:root {
+  /* Couleurs */
+  --papier: #F6EFE3;          /* crème papier (sections) */
+  --film: #F7E4D9;            /* fond exact mesuré sur les images du film */
+  --papier-2: #EFE3D0;        /* papier teinté (cartes, plats) */
+  --papier-3: #E6D6BE;
+  --laque: #B82928;           /* rouge laque */
+  --laque-2: #7E1A19;         /* rouge profond */
+  --or: #E9B949;              /* jaune or */
+  --or-fonce: #735109;        /* or lisible sur crème (AA) */
+  --encre: #23170F;           /* encre */
+  --encre-2: #5A4636;         /* texte secondaire (AA sur papier) */
+  --filet: rgba(35, 23, 15, 0.12);
+
+  /* Typo */
+  --serif: 'Bodoni Moda', 'Didot', 'Bodoni 72', Georgia, serif;
+  --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --zh: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+
+  --t-hero: clamp(2.6rem, 1.6rem + 4.2vw, 6.2rem);
+  --t-h2: clamp(2.3rem, 1.5rem + 3.2vw, 4.8rem);
+  --t-h3: clamp(1.6rem, 1.25rem + 1.2vw, 2.4rem);
+  --t-chapeau: clamp(1.125rem, 1.05rem + 0.35vw, 1.3rem);
+  --t-corps: clamp(1.0625rem, 1rem + 0.2vw, 1.1875rem);
+  --t-petit: 0.9375rem;
+  --t-etiquette: 0.875rem;
+
+  /* Espaces & formes */
+  --marge: clamp(1.25rem, 0.6rem + 3vw, 4.5rem);
+  --section: clamp(5rem, 3rem + 8vw, 10rem);
+  --largeur: 1320px;
+  --rayon: 18px;
+  --rayon-s: 10px;
+
+  /* Mouvement */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);       /* expo.out */
+  --ease-3: cubic-bezier(0.215, 0.61, 0.355, 1); /* power3.out */
+  --d: 0.6s;
+
+  --nav-h: 64px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--encre);
+  font: 400 var(--t-corps)/1.6 var(--sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+img, svg, picture, canvas, video { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+h1, h2, h3, h4, p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+::selection { background: var(--laque); color: var(--papier); }
+
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--laque); outline-offset: 4px; border-radius: 6px; }
+
+.sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip {
+  position: fixed; left: 1rem; top: 1rem; z-index: 200; transform: translateY(-160%);
+  background: var(--encre); color: var(--papier); padding: .75rem 1.1rem; border-radius: 999px; text-decoration: none;
+  transition: transform .3s var(--ease);
+}
+.skip:focus-visible { transform: none; }
+
+/* ------------------------------------------------------------------ Typo */
+.zh, :where(:not(html))[lang="zh-Hans"] { font-family: var(--zh); font-weight: 700; letter-spacing: 0.04em; } /* pas html (la page chinoise porte lang="zh-Hans") ; :where garde la spécificité d’origine */
+.zh { color: var(--laque); }
+.etiquette {
+  font: 600 var(--t-etiquette)/1.3 var(--sans);
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--laque);
+  display: inline-flex; align-items: center; gap: .6em;
+}
+.etiquette::before { content: ''; width: 1.75rem; height: 2px; background: currentColor; border-radius: 2px; flex: none; }
+.etiquette .zh { letter-spacing: .1em; font-size: 1.12em; }
+.etiquette--or { color: var(--or-fonce); }
+.or { color: var(--or-fonce); }
+.titre-section {
+  font: 500 var(--t-h2)/1.02 var(--serif);
+  letter-spacing: -0.015em;
+  font-variation-settings: 'opsz' 96;
+}
+.titre-section em, .resa__titre em { font-style: italic; font-weight: 400; color: var(--laque); }
+.chapeau { font-size: var(--t-chapeau); line-height: 1.55; color: var(--encre-2); max-width: 36rem; }
+.titre-zh { font: 900 clamp(1.4rem, 1rem + 1.4vw, 2.2rem)/1 var(--zh); color: var(--laque); letter-spacing: 0.3em; }
+
+/* ------------------------------------------------------------------ Sections */
+.section { position: relative; padding: var(--section) var(--marge); }
+.section__tete { max-width: var(--largeur); margin: 0 auto clamp(2.5rem, 2rem + 3vw, 5rem); display: grid; gap: 1.1rem; justify-items: start; }
+
+/* ------------------------------------------------------------------ Boutons */
+.btn {
+  --bg: transparent; --fg: var(--encre); --bd: transparent;
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: .55em;
+  min-height: 48px; padding: .8rem 1.5rem;
+  border-radius: 999px; border: 1.5px solid var(--bd); background: var(--bg); color: var(--fg);
+  font: 600 1rem/1 var(--sans); letter-spacing: .01em; text-decoration: none; white-space: nowrap;
+  transition: background-color .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease), transform .2s var(--ease);
+  will-change: transform;
+}
+.btn:active { transform: scale(.97); }
+.btn--rouge { --bg: var(--laque); --fg: #FFF8EE; --bd: var(--laque); box-shadow: 0 10px 24px -12px rgba(126, 26, 25, .55); }
+.btn--rouge:hover { --bg: var(--laque-2); --bd: var(--laque-2); box-shadow: 0 14px 30px -12px rgba(126, 26, 25, .7); }
+.btn--ligne { --bd: rgba(35, 23, 15, .28); --bg: rgba(246, 239, 227, .6); }
+.btn--ligne:hover { --bd: var(--encre); --bg: var(--encre); --fg: var(--papier); }
+.btn--or { --bg: var(--or); --fg: var(--encre); --bd: var(--or); }
+.btn--or:hover { --bg: #f2c85e; }
+.btn--petit { min-height: 44px; padding: .6rem 1.15rem; font-size: .9375rem; }
+.btn--grand { min-height: 60px; padding: 1rem 2rem; font-size: 1.0625rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+.lien { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+
+/* Infos pratiques */
+.adr, .tel { display: block; text-decoration: none; transition: color .3s var(--ease); }
+.adr span { display: block; }
+.adr:hover, .tel:hover { color: var(--laque); }
+.tel { font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* Mention de prix à confirmer (visible tant que plats.json > a_confirmer = true) */
+.a-confirmer { display: inline-block; font: 600 .75rem/1 var(--sans); letter-spacing: .1em; font-style: normal; color: var(--laque-2); border: 1px dashed currentColor; border-radius: 4px; padding: .3em .5em; vertical-align: middle; }
+
+/* ------------------------------------------------------------------ Fenêtres de choix */
+dialog.choix { border: 0; padding: 0; background: transparent; max-width: none; max-height: none; width: 100%; height: 100%; color: var(--encre); }
+dialog.choix::backdrop { background: rgba(35, 23, 15, .42); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.choix__boite {
+  position: relative; margin: auto; top: 50%; transform: translateY(-50%);
+  width: min(560px, calc(100% - 2rem)); max-height: calc(100% - 2rem); overflow: auto;
+  background: var(--papier); border-radius: 24px; padding: clamp(1.6rem, 1rem + 2vw, 2.6rem);
+  box-shadow: 0 40px 80px -30px rgba(35, 23, 15, .5);
+  display: grid; gap: 1rem;
+}
+.choix__titre { font: 500 var(--t-h3)/1.1 var(--serif); padding-right: 2.5rem; }
+.choix__fermer { position: absolute; top: .9rem; right: .9rem; width: 44px; height: 44px; border-radius: 50%; font-size: 1.6rem; line-height: 1; display: grid; place-items: center; transition: background-color .3s var(--ease); }
+.choix__fermer:hover { background: var(--papier-2); }
+.choix__liste { display: grid; gap: .5rem; margin-top: .25rem; }
+.choix__item {
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: 'nom cta' 'adr cta'; align-items: center; column-gap: 1rem;
+  padding: .95rem 1.1rem; border-radius: 14px; background: var(--papier-2); text-decoration: none; min-height: 64px;
+  transition: background-color .3s var(--ease), color .3s var(--ease);
+}
+.choix__nom { grid-area: nom; font: 500 1.25rem/1.2 var(--serif); }
+.choix__adr { grid-area: adr; font-size: var(--t-petit); color: var(--encre-2); }
+.choix__cta { grid-area: cta; font-weight: 600; font-size: var(--t-petit); color: var(--laque); }
+a.choix__item:hover { background: var(--laque); color: #FFF8EE; }
+a.choix__item:hover .choix__adr, a.choix__item:hover .choix__cta { color: inherit; }
+.choix__item--off { opacity: .62; }
+.choix__item--off .choix__cta { color: var(--encre-2); font-weight: 500; }
+
+/* ------------------------------------------------------------------ Grain papier */
+.grain {
+  position: fixed; inset: 0; z-index: 150; pointer-events: none; opacity: .035; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

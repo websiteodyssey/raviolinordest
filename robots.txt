@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raviolinordest.fr/sitemap.xml

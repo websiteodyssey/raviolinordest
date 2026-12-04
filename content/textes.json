@@ -1,0 +1,947 @@
+{
+  "_lisezmoi": "Textes du site en FR, EN et ZH (chinois simplifié, code « zh », html lang=\"zh-Hans\"). Les textes du film sont calés sur les images : debut/fin = numéros d'image (1 à 145). focale_mobile = [image, x] : centre horizontal (0 à 1) du cadrage portrait sur mobile, interpolé entre les points ; relancer ./build.sh film après modification. Film : film.scenes[].zh et film.fin.zh = caractère(s) décoratif(s) ; le texte chinois des scènes est sous « zh-Hans » (titre, texte, bouton).",
+  "film": {
+    "images": 145,
+    "scenes": [
+      {
+        "cle": "village",
+        "chapitre": 1,
+        "debut": 1,
+        "fin": 16,
+        "zh": "东北",
+        "fr": {
+          "titre": "Une recette du Nord-Est",
+          "texte": "La farine tamisée, la pâte pétrie à la main."
+        },
+        "en": {
+          "titre": "A recipe from the North-East",
+          "texte": "Sifted flour, dough kneaded by hand."
+        },
+        "zh-Hans": {
+          "titre": "一份来自东北的配方",
+          "texte": "面粉细细过筛，面团手工揉制。"
+        }
+      },
+      {
+        "cle": "famille",
+        "chapitre": 2,
+        "debut": 22,
+        "fin": 42,
+        "zh": "家",
+        "fr": {
+          "titre": "Trois générations à table",
+          "texte": "Une recette de famille, transmise de mains en mains."
+        },
+        "en": {
+          "titre": "Three generations at the table",
+          "texte": "A family recipe, passed from hand to hand."
+        },
+        "zh-Hans": {
+          "titre": "三代人，围坐一桌",
+          "texte": "一份家传配方，一代代亲手相传。"
+        }
+      },
+      {
+        "cle": "matin",
+        "chapitre": 2,
+        "debut": 49,
+        "fin": 62,
+        "zh": "手工",
+        "fr": {
+          "titre": "Faits chaque matin",
+          "texte": "Grillés, vapeur ou en soupe. Pliés à la main, 100 % maison."
+        },
+        "en": {
+          "titre": "Made every morning",
+          "texte": "Pan-fried, steamed or in soup. Folded by hand, 100% homemade."
+        },
+        "zh-Hans": {
+          "titre": "每天早上现包",
+          "texte": "煎饺、蒸饺或水饺。手工捏褶，100% 自制。"
+        }
+      },
+      {
+        "cle": "route",
+        "chapitre": 3,
+        "debut": 82,
+        "fin": 108,
+        "zh": "路",
+        "fr": {
+          "titre": "La recette prend la route",
+          "texte": ""
+        },
+        "en": {
+          "titre": "The recipe hits the road",
+          "texte": ""
+        },
+        "zh-Hans": {
+          "titre": "这份配方，上路了",
+          "texte": ""
+        }
+      },
+      {
+        "cle": "belleville",
+        "chapitre": 4,
+        "debut": 117,
+        "fin": 130,
+        "zh": "",
+        "fr": {
+          "titre": "Belleville, depuis 2009",
+          "texte": "Le berceau de Ravioli Nord-Est."
+        },
+        "en": {
+          "titre": "Belleville, since 2009",
+          "texte": "Where Ravioli Nord-Est was born."
+        },
+        "zh-Hans": {
+          "titre": "Belleville 美丽城，始于2009年",
+          "texte": "东北饺子王的发源地。"
+        }
+      },
+      {
+        "cle": "paris",
+        "chapitre": 4,
+        "debut": 134,
+        "fin": 145,
+        "zh": "巴黎",
+        "fr": {
+          "titre": "Une cantine chinoise au cœur de Paris",
+          "texte": ""
+        },
+        "en": {
+          "titre": "A Chinese canteen in the heart of Paris",
+          "texte": ""
+        },
+        "zh-Hans": {
+          "titre": "巴黎市中心的中式小馆",
+          "texte": ""
+        }
+      }
+    ],
+    "fin": {
+      "zh": "五家店",
+      "fr": {
+        "titre": "Cinq adresses à Paris",
+        "texte": "De Belleville à Montparnasse.",
+        "bouton": "Nos restaurants"
+      },
+      "en": {
+        "titre": "Five addresses in Paris",
+        "texte": "From Belleville to Montparnasse.",
+        "bouton": "Our restaurants"
+      },
+      "zh-Hans": {
+        "titre": "巴黎五家门店",
+        "texte": "从 Belleville 到 Montparnasse。",
+        "bouton": "我们的餐厅"
+      }
+    },
+    "focale_mobile": [
+      [
+        1,
+        0.5
+      ],
+      [
+        12,
+        0.45
+      ],
+      [
+        19,
+        0.45
+      ],
+      [
+        25,
+        0.4
+      ],
+      [
+        31,
+        0.34
+      ],
+      [
+        40,
+        0.36
+      ],
+      [
+        45,
+        0.45
+      ],
+      [
+        49,
+        0.38
+      ],
+      [
+        55,
+        0.45
+      ],
+      [
+        61,
+        0.42
+      ],
+      [
+        70,
+        0.45
+      ],
+      [
+        80,
+        0.5
+      ],
+      [
+        85,
+        0.45
+      ],
+      [
+        91,
+        0.42
+      ],
+      [
+        97,
+        0.45
+      ],
+      [
+        103,
+        0.5
+      ],
+      [
+        109,
+        0.55
+      ],
+      [
+        115,
+        0.5
+      ],
+      [
+        120,
+        0.48
+      ],
+      [
+        128,
+        0.45
+      ],
+      [
+        133,
+        0.5
+      ],
+      [
+        145,
+        0.5
+      ]
+    ]
+  },
+  "chapitres": {
+    "fr": [
+      "Le village",
+      "La famille",
+      "La route",
+      "Paris",
+      "Nos adresses"
+    ],
+    "en": [
+      "The village",
+      "The family",
+      "The road",
+      "Paris",
+      "Our addresses"
+    ],
+    "zh": [
+      "故乡",
+      "一家人",
+      "上路",
+      "巴黎",
+      "我们的门店"
+    ]
+  },
+  "ui": {
+    "fr": {
+      "nav_histoire": "Notre histoire",
+      "nav_plats": "Nos plats",
+      "nav_adresses": "Nos adresses",
+      "reserver": "Réserver",
+      "chargement": "Chargement",
+      "passer": "Passer l'histoire",
+      "defiler": "Faites défiler",
+      "carte_titre": "Nos restaurants",
+      "carte_sous": "Cinq adresses à Paris, une même recette.",
+      "vue_carte": "Carte",
+      "vue_liste": "Liste",
+      "emporter": "À emporter",
+      "livraison": "Livraison",
+      "la_carte": "La carte",
+      "itineraire": "Itinéraire",
+      "fermer": "Fermer",
+      "premiere": "La première adresse",
+      "appeler": "Appeler",
+      "resa_tel": "Réservation par téléphone",
+      "adresses_titre": "Nos adresses",
+      "adresses_sous": "Cinq quartiers, une même recette.",
+      "plats_titre": "Nos plats",
+      "plats_sous": "Faits chaque matin, selon une recette de famille transmise sur trois générations.",
+      "prix_a_confirmer": "PRIX À CONFIRMER",
+      "photo_a_venir": "Illustration",
+      "midi_voir": "Voir la carte",
+      "bandeau": [
+        "Faits chaque matin",
+        "100 % maison",
+        "Pliés à la main",
+        "Depuis 2009",
+        "Cinq adresses à Paris"
+      ],
+      "resa_titre_1": "On vous garde",
+      "resa_titre_2": "une table.",
+      "resa_bouton": "Réserver une table",
+      "resa_carte": "Découvrir la carte",
+      "resa_note": "Cinq adresses à Paris, depuis 2009.",
+      "choix_titre_reserver": "Où voulez-vous réserver ?",
+      "choix_titre_carte": "Quelle carte voulez-vous voir ?",
+      "footer_phrase": "Raviolis traditionnels du Nord-Est de la Chine, faits chaque matin depuis 2009.",
+      "footer_explorer": "Explorer",
+      "footer_suivre": "Suivre",
+      "mentions": "Mentions légales",
+      "mentions_texte": "[À FOURNIR : éditeur du site, adresse du siège, SIRET, directeur de la publication, hébergeur.]",
+      "nav_carte": "La carte",
+      "lc_titre": "La carte",
+      "lc_sous": "Neuf familles, un seul geste.",
+      "lc_rubriques": "Familles de la carte",
+      "lc_noms": "",
+      "formules_titre": "Les formules",
+      "formules_sous": "Simples et complètes",
+      "galerie_titre": "À table, chez nous.",
+      "maison_titre": "La maison",
+      "faq_titre": "Questions fréquentes",
+      "faq_sous": "Les réponses rapides, adresse par adresse.",
+      "lc_propositions": "propositions",
+      "lc_indispo": "Indisponible",
+      "formules_n": "Formule n°",
+      "formules_photo_alt": "Xiaolongbao ouverts, vus du dessus",
+      "bandeau_2": [
+        [
+          "饺子",
+          "Raviolis"
+        ],
+        [
+          "煎",
+          "Grillés"
+        ],
+        [
+          "蒸",
+          "Vapeur"
+        ],
+        [
+          "煮",
+          "En soupe"
+        ],
+        [
+          "东北",
+          "Nord-Est"
+        ],
+        [
+          "手工",
+          "Fait main"
+        ]
+      ],
+      "logo_retour": "Ravioli Nord-Est, retour au début",
+      "logo_alt": "Ravioli Nord-Est 东北饺子王, depuis 2009",
+      "aria_nav": "Navigation principale",
+      "aria_menu": "Menu",
+      "aria_affichage": "Affichage",
+      "carte_alt": "Carte illustrée de Paris avec les cinq restaurants Ravioli Nord-Est : Batignolles, Grands Boulevards, Belleville, Châtelet et Montparnasse",
+      "lire_suite": "Lire la suite",
+      "reduire": "Réduire",
+      "pas_en_ligne": "Pas encore en ligne"
+    },
+    "en": {
+      "nav_histoire": "Our story",
+      "nav_plats": "Our dishes",
+      "nav_adresses": "Our addresses",
+      "reserver": "Book",
+      "chargement": "Loading",
+      "passer": "Skip the story",
+      "defiler": "Scroll",
+      "carte_titre": "Our restaurants",
+      "carte_sous": "Five addresses in Paris, one recipe.",
+      "vue_carte": "Map",
+      "vue_liste": "List",
+      "emporter": "Takeaway",
+      "livraison": "Delivery",
+      "la_carte": "Menu",
+      "itineraire": "Directions",
+      "fermer": "Close",
+      "premiere": "Our first address",
+      "appeler": "Call",
+      "resa_tel": "Book by phone",
+      "adresses_titre": "Our addresses",
+      "adresses_sous": "Five neighbourhoods, one recipe.",
+      "plats_titre": "Our dishes",
+      "plats_sous": "Made every morning, from a family recipe handed down over three generations.",
+      "prix_a_confirmer": "PRICES TO BE CONFIRMED",
+      "photo_a_venir": "Illustration",
+      "midi_voir": "See the menu",
+      "bandeau": [
+        "Made every morning",
+        "100% homemade",
+        "Folded by hand",
+        "Since 2009",
+        "Five addresses in Paris"
+      ],
+      "resa_titre_1": "We'll keep",
+      "resa_titre_2": "a table for you.",
+      "resa_bouton": "Book a table",
+      "resa_carte": "Discover the menu",
+      "resa_note": "Five addresses in Paris, since 2009.",
+      "choix_titre_reserver": "Where would you like to book?",
+      "choix_titre_carte": "Which menu would you like to see?",
+      "footer_phrase": "Traditional dumplings from North-East China, made every morning since 2009.",
+      "footer_explorer": "Explore",
+      "footer_suivre": "Follow",
+      "mentions": "Legal notice",
+      "mentions_texte": "[TO BE PROVIDED: site publisher, registered office, SIRET, publication director, host.]",
+      "nav_carte": "Menu",
+      "lc_titre": "The menu",
+      "lc_sous": "Nine families, one single fold.",
+      "lc_rubriques": "Menu families",
+      "lc_noms": "Dish names are given as written on the restaurant’s French menu.",
+      "formules_titre": "Set menus",
+      "formules_sous": "Simple and complete",
+      "galerie_titre": "At our tables.",
+      "maison_titre": "The house",
+      "faq_titre": "Frequently asked questions",
+      "faq_sous": "Quick answers, address by address.",
+      "lc_propositions": "dishes",
+      "lc_indispo": "Unavailable",
+      "formules_n": "Set menu no.",
+      "formules_photo_alt": "Xiaolongbao cut open, seen from above",
+      "bandeau_2": [
+        [
+          "饺子",
+          "Dumplings"
+        ],
+        [
+          "煎",
+          "Pan-fried"
+        ],
+        [
+          "蒸",
+          "Steamed"
+        ],
+        [
+          "煮",
+          "In broth"
+        ],
+        [
+          "东北",
+          "Northeast"
+        ],
+        [
+          "手工",
+          "Handmade"
+        ]
+      ],
+      "logo_retour": "Ravioli Nord-Est, back to the top",
+      "logo_alt": "Ravioli Nord-Est 东北饺子王, since 2009",
+      "aria_nav": "Main navigation",
+      "aria_menu": "Menu",
+      "aria_affichage": "View",
+      "carte_alt": "Illustrated map of Paris with the five Ravioli Nord-Est restaurants: Batignolles, Grands Boulevards, Belleville, Châtelet and Montparnasse",
+      "lire_suite": "Read more",
+      "reduire": "Show less",
+      "pas_en_ligne": "Not available online"
+    },
+    "zh": {
+      "nav_histoire": "我们的故事",
+      "nav_plats": "特色菜",
+      "nav_adresses": "门店地址",
+      "reserver": "订座",
+      "chargement": "加载中",
+      "passer": "跳过故事",
+      "defiler": "向下滑动",
+      "carte_titre": "我们的餐厅",
+      "carte_sous": "巴黎五家门店，同一份配方。",
+      "vue_carte": "地图",
+      "vue_liste": "列表",
+      "emporter": "外带",
+      "livraison": "外送",
+      "la_carte": "菜单",
+      "itineraire": "路线",
+      "fermer": "关闭",
+      "premiere": "创始老店",
+      "appeler": "致电",
+      "resa_tel": "电话订座",
+      "adresses_titre": "我们的门店",
+      "adresses_sous": "五个街区，同一份配方。",
+      "plats_titre": "我们的特色菜",
+      "plats_sous": "每天早上现包，用的是三代相传的家传配方。",
+      "prix_a_confirmer": "价格待确认",
+      "photo_a_venir": "插图",
+      "midi_voir": "查看菜单",
+      "bandeau": [
+        "每天早上现包",
+        "100% 自制",
+        "手工捏褶",
+        "始于2009年",
+        "巴黎五家门店"
+      ],
+      "resa_titre_1": "给您",
+      "resa_titre_2": "留一张桌。",
+      "resa_bouton": "预订座位",
+      "resa_carte": "浏览菜单",
+      "resa_note": "巴黎五家门店，始于2009年。",
+      "choix_titre_reserver": "您想在哪家门店订座？",
+      "choix_titre_carte": "您想查看哪家门店的菜单？",
+      "footer_phrase": "中国东北传统饺子，自2009年起每天早上现包。",
+      "footer_explorer": "浏览",
+      "footer_suivre": "关注我们",
+      "mentions": "法律声明",
+      "mentions_texte": "[待提供：网站发布者、注册地址、SIRET 编号、出版负责人、托管服务商。]",
+      "nav_carte": "菜单",
+      "lc_titre": "完整菜单",
+      "lc_sous": "九大类，同一份手艺。",
+      "lc_rubriques": "菜单分类",
+      "lc_noms": "菜名以餐厅的法文菜单为准，中文名仅供参考。",
+      "formules_titre": "套餐",
+      "formules_sous": "省心之选",
+      "galerie_titre": "开饭啦。",
+      "maison_titre": "三代人，一个褶。",
+      "faq_titre": "常见问题",
+      "faq_sous": "快速解答，逐店说明。",
+      "lc_propositions": "道菜",
+      "lc_indispo": "暂不供应",
+      "formules_n": "No.",
+      "formules_photo_alt": "切开的小笼包，俯拍",
+      "bandeau_2": [
+        [
+          "饺子",
+          "Raviolis"
+        ],
+        [
+          "煎",
+          "Grillés"
+        ],
+        [
+          "蒸",
+          "Vapeur"
+        ],
+        [
+          "煮",
+          "En soupe"
+        ],
+        [
+          "东北",
+          "Nord-Est"
+        ],
+        [
+          "手工",
+          "Fait main"
+        ]
+      ],
+      "logo_retour": "东北饺子王，返回顶部",
+      "logo_alt": "Ravioli Nord-Est 东北饺子王，始于2009年",
+      "aria_nav": "主导航",
+      "aria_menu": "导航菜单",
+      "aria_affichage": "显示方式",
+      "carte_alt": "巴黎手绘地图，标出东北饺子王的五家门店：Batignolles、Grands Boulevards、Belleville、Châtelet 和 Montparnasse",
+      "lire_suite": "展开全文",
+      "reduire": "收起",
+      "pas_en_ligne": "暂未开通线上服务"
+    }
+  },
+  "restaurants_en": {
+    "belleville": {
+      "accroche": "Since 2009, the birthplace of Ravioli Nord-Est",
+      "presentation": "It all began here, in 2009, in a small address in Belleville: a family recipe from North-East China, a few tables, and the wish to share with Parisians the real dumplings of our childhood. Seventeen years later, this counter is still our home, where dumplings are kneaded, folded and enjoyed just like on the very first day. Between time-worn walls and the scent of broth drifting from the kitchen, Belleville is not just our first address: it is the root of the whole Ravioli Nord-Est story."
+    },
+    "chatelet": {
+      "accroche": "At the heart of Parisian bustle",
+      "presentation": "Right in the centre of Châtelet, close to the shops and lively streets, our restaurant is a warm haven for a tasty moment, just the two of you or with friends. A delicious break in the middle of Parisian energy."
+    },
+    "grands-boulevards": {
+      "accroche": "A gourmet stop after a day in Paris",
+      "presentation": "A few steps from the theatres and the city's landmarks, our Grands Boulevards restaurant welcomes you in a setting inspired by traditional China. After a day of sightseeing or before a show, gather around our large tables for a friendly moment with family, friends or as a couple."
+    },
+    "batignolles": {
+      "accroche": "The authenticity of a Chinese canteen, the warmth of a neighbourhood",
+      "presentation": "In the heart of Batignolles, a bohemian district of markets, families and street cafés, our 17th-arrondissement address is the neighbourhood's Chinese canteen. People drop in for a market-day lunch, a family dinner or simply a bowl of homemade dumplings, eaten without fuss, elbow to elbow, as in the alleys of North-East China. Two popular cultures speaking the same language: good food, shared generously."
+    },
+    "montparnasse": {
+      "accroche": "A gourmet break on rue de la Gaîté.",
+      "presentation": "At 10 bis rue de la Gaîté, our 14th-arrondissement address welcomes you with the flavours of North-East China. Dumplings, xiaolongbao and noodles are shared at the table, for lunch, dinner with friends or a family meal. Settle in for a friendly break in the heart of Montparnasse, or order takeaway to enjoy your favourites at home."
+    }
+  },
+  "carte_positions": {
+    "_lisezmoi": "Position de la POINTE de chaque épingle sur img/carte-paris (x, y en % de l'image) : le sommet du ravioli doré posé sur le toit de chaque pagode. Mesurée sur _assets/_stills-x2/carte-paris.png (3344 × 1882) puis vérifiée par capture zoomée le 04/12/2026.",
+    "batignolles": [
+      34.24,
+      18
+    ],
+    "grands-boulevards": [
+      54.63,
+      24.35
+    ],
+    "belleville": [
+      75.45,
+      19.3
+    ],
+    "chatelet": [
+      69.14,
+      37.95
+    ],
+    "montparnasse": [
+      20.19,
+      51.45
+    ]
+  },
+  "formules_en": {
+    "noms": {
+      "Déjeuner formule solo": "Solo lunch set",
+      "Menu Duo": "Duo menu"
+    },
+    "textes": {
+      "1 entrée froide + 1 raviolis aux choix": "1 cold starter + 1 dumplings of your choice",
+      "2 entrées froides + 3 raviolis aux choix": "2 cold starters + 3 dumplings of your choice"
+    }
+  },
+  "maison": {
+    "_note": "FR : les textes viennent de infos.json (a_propos, accroches). EN et ZH : traductions de ces mêmes textes (ZH : formulations du site Ody quand elles existent). alt = textes alternatifs des deux photos.",
+    "fr": {
+      "etiquette": "Depuis 2009",
+      "chiffres": {
+        "depuis": "première adresse, à Belleville",
+        "adresses": "adresses à Paris",
+        "generations": "générations, une même recette",
+        "maison": "fait maison, chaque matin",
+        "familles": "familles de plats à la carte"
+      },
+      "alt": [
+        "Grande tablée dressée, banquettes rouges et mur « I love Paris »",
+        "Raviolis verts, l’un ouvert sur sa farce"
+      ]
+    },
+    "en": {
+      "etiquette": "Since 2009",
+      "accueil_titre": "Welcome to Raviolis Nord-Est",
+      "accueil": "Taste the best dumplings in Paris, with a selection of iconic and signature recipes",
+      "restaurant": "Our dumplings are made every morning in our restaurant. The recipe has been handed down for three generations",
+      "a_propos": [
+        "Ravioli Nord Est invites you to taste its specialities from North-East China...",
+        "In a resolutely modern and cosy setting, we invite you to come and enjoy our Chinese specialities."
+      ],
+      "menu": "Here, every bite tells a story of North-East China.",
+      "chiffres": {
+        "depuis": "first address, in Belleville",
+        "adresses": "addresses in Paris",
+        "generations": "generations, one recipe",
+        "maison": "homemade, every morning",
+        "familles": "dish families on the menu"
+      },
+      "alt": [
+        "A long table set with dishes, red benches and an “I love Paris” wall",
+        "Green dumplings, one opened on its filling"
+      ]
+    },
+    "zh": {
+      "etiquette": "始于2009年",
+      "accueil": "巴黎最好的饺子：经典与招牌，尽在此选",
+      "restaurant": "我们的饺子每天早上在店里现包，这份配方已传承三代",
+      "a_propos": [
+        "东北饺子王邀您品尝来自中国东北的特色美食……",
+        "在现代又温馨的环境里，欢迎您来细细品味我们的中国特色菜。"
+      ],
+      "menu": "在这里，每一口都讲述着中国东北的故事。",
+      "chiffres": {
+        "depuis": "第一家店，开在美丽城",
+        "adresses": "家门店，都在巴黎",
+        "generations": "代人，同一份配方",
+        "maison": "自制，每天早上现包",
+        "familles": "大类菜品，尽在菜单"
+      },
+      "alt": [
+        "摆满菜肴的长桌，红色长椅和“I love Paris”墙",
+        "绿色饺子，其中一个切开露出馅料"
+      ]
+    }
+  },
+  "faq": {
+    "_note": "Réponses construites à partir de infos.json et carte.json (carte du site Ody) : les {jetons} sont remplacés au rendu (js/render.js > faqItems).",
+    "fr": [
+      {
+        "q": "Où se trouvent vos restaurants ?",
+        "a": "Nous avons cinq adresses à Paris : {adresses}."
+      },
+      {
+        "q": "Peut-on réserver une table ?",
+        "a": "Oui. En ligne pour {resa_en_ligne}. Par téléphone pour {resa_tel}."
+      },
+      {
+        "q": "Livrez-vous ?",
+        "a": "Oui, avec Deliveroo, depuis {livraison}."
+      },
+      {
+        "q": "Peut-on commander à emporter ?",
+        "a": "Oui, la commande à emporter se passe en ligne pour {emporter}."
+      },
+      {
+        "q": "Quelles sont vos formules ?",
+        "a": "{solo_nom} à {solo_prix} : {solo_detail}. {duo_nom} à {duo_prix} : {duo_detail}. Les disponibilités peuvent varier selon l'adresse."
+      },
+      {
+        "q": "Vendez-vous des raviolis surgelés ?",
+        "a": "Oui, à emporter : raviolis surgelés à {surg_prix} les {surg_qte} pièces ({surg_n} farces), Xiao Long Bao surgelés à {xlb_prix} les {xlb_qte} pièces (porc ou poulet)."
+      },
+      {
+        "q": "Avez-vous des plats végétariens ?",
+        "a": "Oui, par exemple : {vege}."
+      },
+      {
+        "q": "Depuis quand existe Ravioli Nord-Est ?",
+        "a": "Depuis {depuis}, avec une première adresse à Belleville ({belleville}). Nos raviolis sont préparés chaque matin, selon une recette transmise depuis trois générations."
+      }
+    ],
+    "en": [
+      {
+        "q": "Where are your restaurants?",
+        "a": "We have five addresses in Paris: {adresses}."
+      },
+      {
+        "q": "Can I book a table?",
+        "a": "Yes. Online for {resa_en_ligne}. By phone for {resa_tel}."
+      },
+      {
+        "q": "Do you deliver?",
+        "a": "Yes, with Deliveroo, from {livraison}."
+      },
+      {
+        "q": "Can I order takeaway?",
+        "a": "Yes, takeaway can be ordered online for {emporter}."
+      },
+      {
+        "q": "What set menus do you offer?",
+        "a": "{solo_nom} at {solo_prix}: {solo_detail}. {duo_nom} at {duo_prix}: {duo_detail}. Availability may vary by location."
+      },
+      {
+        "q": "Do you sell frozen dumplings?",
+        "a": "Yes, to take away: frozen dumplings at {surg_prix} for {surg_qte} pieces ({surg_n} fillings), frozen Xiao Long Bao at {xlb_prix} for {xlb_qte} pieces (pork or chicken)."
+      },
+      {
+        "q": "Do you have vegetarian dishes?",
+        "a": "Yes, for example (names as on the French menu): {vege}."
+      },
+      {
+        "q": "How long has Ravioli Nord-Est been around?",
+        "a": "Since {depuis}, with a first address in Belleville ({belleville}). Our dumplings are made every morning, following a recipe handed down for three generations."
+      }
+    ],
+    "zh": [
+      {
+        "q": "你们的餐厅在哪里？",
+        "a": "我们在巴黎有五家门店：{adresses}。"
+      },
+      {
+        "q": "可以订座吗？",
+        "a": "可以。{resa_en_ligne} 可在线订座；{resa_tel} 可电话订座。"
+      },
+      {
+        "q": "提供外送吗？",
+        "a": "提供，通过 Deliveroo 外送，配送门店：{livraison}。"
+      },
+      {
+        "q": "可以点外带吗？",
+        "a": "可以，{emporter} 门店支持在线下单外带。"
+      },
+      {
+        "q": "你们有哪些套餐？",
+        "a": "{solo_nom}，{solo_prix}：{solo_detail}。{duo_nom}，{duo_prix}：{duo_detail}。各门店供应情况可能不同。"
+      },
+      {
+        "q": "你们卖速冻饺子吗？",
+        "a": "有，可以外带：速冻饺子每份{surg_qte}个，{surg_prix}（共{surg_n}种馅料）；速冻小笼包每份{xlb_qte}个，{xlb_prix}（猪肉或鸡肉）。"
+      },
+      {
+        "q": "有素食菜品吗？",
+        "a": "有，例如：{vege}。"
+      },
+      {
+        "q": "东北饺子王是哪一年开业的？",
+        "a": "{depuis}年开业，第一家店开在美丽城（{belleville}）。我们的饺子每天早上现包，配方已传承三代。"
+      }
+    ]
+  },
+  "carte_en": {
+    "_note": "Chapos EN des familles de la carte : grillés et vapeur = textes EN du site Ody (cuissons) ; les autres traduits.",
+    "chapos": {
+      "grilles": "Seared in the pan, golden and crisp underneath.",
+      "vapeur": "In the bamboo basket, the dough turns translucent.",
+      "soupes": "The dumplings served in their broth.",
+      "salades": "Served cold, to share before the dumplings.",
+      "surgeles": "To take away, to cook at home."
+    }
+  },
+  "lc_tetes": {
+    "_note": "Têtes de rubrique de « La carte » : texte alternatif de img/carte/tete-<cle>. Une rubrique absente ici n’a pas d’image (caractère seul) : aucune photo libre et représentative (accompagnements, desserts, boissons).",
+    "fr": {
+      "grilles": "Raviolis saisis à la poêle, sur le feu",
+      "vapeur": "Raviolis nature dans un panier vapeur",
+      "soupes": "Bol de raviolis dans leur bouillon",
+      "nouilles": "Soupe de nouilles au bœuf",
+      "salades": "Table garnie d’entrées froides à partager",
+      "surgeles": "Raviolis crus en paniers, prêts à cuire"
+    },
+    "en": {
+      "grilles": "Dumplings searing in the pan over the flame",
+      "vapeur": "Plain dumplings in a bamboo steamer",
+      "soupes": "A bowl of dumplings in their broth",
+      "nouilles": "Beef noodle soup",
+      "salades": "A table set with cold starters to share",
+      "surgeles": "Raw dumplings in baskets, ready to cook"
+    },
+    "zh": {
+      "grilles": "饺子在锅中煎制",
+      "vapeur": "竹蒸笼里的原味饺子",
+      "soupes": "一碗连汤上桌的饺子",
+      "nouilles": "牛肉汤面",
+      "salades": "摆满凉菜、等着大家分享的餐桌",
+      "surgeles": "竹篮里的生饺子，等待下锅"
+    }
+  },
+  "meta": {
+    "_note": "Titre et description de la page par langue (document.title et meta description, mis à jour par main.js). FR : infos.json > meta.",
+    "en": {
+      "title": "Ravioli Nord-Est I 100% homemade Chinese dumplings in Paris",
+      "description": "Ravioli Nord-Est (东北饺子王): traditional dumplings from North-East China, made every morning since 2009. Five addresses in Paris: Belleville, Châtelet, Grands Boulevards, Batignolles and Montparnasse."
+    },
+    "zh": {
+      "title": "东北饺子王 Ravioli Nord-Est | 巴黎手工饺子，100% 自制",
+      "description": "东北饺子王（Ravioli Nord-Est）：中国东北传统饺子，自2009年起每天早上现包。巴黎五家门店：Belleville、Châtelet、Grands Boulevards、Batignolles 和 Montparnasse。"
+    }
+  },
+  "restaurants_zh": {
+    "belleville": {
+      "accroche": "2009年至今，东北饺子王的发源地",
+      "presentation": "一切从这里开始。2009年，美丽城（Belleville）的一间小店里，有一份来自中国东北的家传配方、几张桌子，还有一个心愿：让巴黎人尝到我们儿时的地道饺子。十七年过去，这里依然是我们的老店，和面、捏褶、品尝，一如开张第一天。斑驳的老墙，厨房里飘出的汤香，美丽城不只是我们的第一家店，更是东北饺子王整个故事的根。"
+    },
+    "chatelet": {
+      "accroche": "置身巴黎最热闹的中心",
+      "presentation": "餐厅就在 Châtelet 中心，紧邻商店和热闹的街巷，是一处温暖的小天地。两人小聚或与朋友同来，都能在这里享受一段美味时光：巴黎的繁忙之中，一次可口的歇脚。"
+    },
+    "grands-boulevards": {
+      "accroche": "逛完巴黎，来这里美美吃一顿",
+      "presentation": "我们的 Grands Boulevards 门店距剧院和巴黎地标仅几步之遥，店内装潢取材于传统中国风格。无论是游览了一整天，还是看演出之前，都欢迎围坐在我们的大桌旁，与家人、朋友或另一半共度欢聚时光。"
+    },
+    "batignolles": {
+      "accroche": "地道的中式小馆，温馨的街坊氛围",
+      "presentation": "在 Batignolles 中心，集市、家庭和街边咖啡馆交织成一个文艺街区，我们的17区门店就是这里的街坊中餐馆。赶集日来吃顿午饭，和家人吃顿晚饭，或者只是来一碗自家包的饺子：不讲排场，肩挨着肩，就像在东北的胡同里。两种市井文化说着同一种语言：好吃的，就要大家一起分享。"
+    },
+    "montparnasse": {
+      "accroche": "在 rue de la Gaîté，享受一段美味小憩。",
+      "presentation": "我们的14区门店位于 10 bis rue de la Gaîté，用中国东北的味道迎接您。饺子、小笼包和面条上桌同享，午餐、朋友聚餐或家庭聚会都很合适。来蒙帕纳斯（Montparnasse）中心坐一坐，轻松小憩；也可以点外带，在家享用您最爱的招牌菜。"
+    }
+  },
+  "formules_zh": {
+    "noms": {
+      "Déjeuner formule solo": "单人午餐",
+      "Menu Duo": "双人套餐"
+    },
+    "textes": {
+      "1 entrée froide + 1 raviolis aux choix": "凉菜1份 + 饺子1份（任选）",
+      "2 entrées froides + 3 raviolis aux choix": "凉菜2份 + 饺子3份（任选）"
+    }
+  },
+  "carte_zh": {
+    "_note": "Carte en chinois. titres et chapos (grillés, vapeur, soupes) et note = textes zh du site Ody ; le reste traduit. noms : nom chinois des plats dont le nom français n’a pas de partie chinoise (les autres gardent celle de la carte, après « - »). Seulement les traductions sûres : un plat absent ici reste en français. details : traduction des précisions (« 10 pièces »…).",
+    "titres": {
+      "grilles": "煎饺",
+      "vapeur": "蒸饺",
+      "soupes": "汤类",
+      "nouilles": "面条",
+      "salades": "凉菜",
+      "accompagnements": "配菜",
+      "desserts": "甜品",
+      "surgeles": "速冻水饺",
+      "boissons": "饮品"
+    },
+    "chapos": {
+      "grilles": "下锅煎制，底面金黄酥脆。",
+      "vapeur": "竹笼蒸熟，面皮晶莹剔透。",
+      "soupes": "带汤上桌，热气腾腾。",
+      "salades": "凉拌上桌，吃饺子前先分享。",
+      "surgeles": "打包带走，回家自己煮。"
+    },
+    "note": "价格以欧元计 · 供应视门店而定",
+    "noms": {
+      "Xiao Long Bao grillés au porc": "猪肉煎小笼包",
+      "Xiao Long Bao grillés au poulet": "鸡肉煎小笼包",
+      "Raviolis vapeur au porc, ciboulette, crevette": "猪肉韭菜虾仁",
+      "Raviolis vapeur au porc et choux chinois": "猪肉白菜",
+      "Raviolis vapeur au bœuf et oignon": "牛肉洋葱",
+      "Raviolis vapeur au bœuf, céleri": "牛肉芹菜",
+      "Raviolis vapeur au poulet, chou blanc, champignon": "鸡肉香菇白菜",
+      "Raviolis vapeur à la ciboulette, oeufs": "韭菜鸡蛋",
+      "Raviolis Vapeur mixte": "混合口味",
+      "Xiao Long Bao brioché au porc": "猪肉小笼包",
+      "Xiao Long Bao brioché au Poulet": "鸡肉小笼包",
+      "Soupe de raviolis au poulet": "鸡肉汤饺",
+      "Soupe aux raviolis(10p) au Boeuf": "牛肉汤饺",
+      "Soupe au wontons(12 pièce)": "馄饨汤",
+      "Soupe d'oeufs": "鸡蛋汤",
+      "Soupe de poulet": "鸡汤",
+      "Soupe de Boeuf": "牛肉汤",
+      "Soupe de nouilles au bœuf": "牛肉汤面",
+      "Nouilles en soupe au bœuf avec wonton": "牛肉馄饨面",
+      "Nouilles sautés au bœuf": "牛肉炒面",
+      "Nouilles sautés au poulet": "鸡肉炒面",
+      "Nouilles sautés au crevettes": "虾仁炒面",
+      "Nouilles sautés végétarien": "素炒面",
+      "Riz Blanc": "白米饭",
+      "Riz sauté à la cantonaise": "扬州炒饭",
+      "Sauce piquante": "辣椒酱",
+      "Mochi": "麻薯",
+      "Raviolis surgelés au porc, ciboulette, crevettes": "猪肉韭菜虾仁",
+      "Raviolis surgelés au porc, chou blanc": "猪肉白菜",
+      "Raviolis surgelés à l'agneau et aux oignons": "羊肉洋葱",
+      "Raviolis surgelés bœuf et oignons": "牛肉洋葱",
+      "Raviolis surgelés au bœuf, céleri": "牛肉芹菜",
+      "Raviolis surgelés au poulet, chou blanc, champignons": "鸡肉香菇白菜",
+      "Raviolis surgelés à la ciboulette et œufs": "韭菜鸡蛋",
+      "Raviolis surgelés au tofu sec, champignons noirs, chou blanc": "豆腐干木耳白菜",
+      "Xiao Long Bao surgelés - Porc": "猪肉小笼包",
+      "Xiao Long Bao surgelés - Poulet": "鸡肉小笼包",
+      "Bière Tsingtao - 33cl": "青岛啤酒 33cl",
+      "Bière Tsingtao - 64cl": "青岛啤酒 64cl",
+      "Thé glacé au citron et miel - 50cl": "蜂蜜柠檬冰茶 50cl",
+      "Coca-Cola - 33cl": "可口可乐 33cl",
+      "Coca zero 33cl": "零度可乐 33cl",
+      "Evian - 50cl": "依云矿泉水 50cl",
+      "Lait de soja - 33cl": "豆奶 33cl",
+      "Lait de coco - 33cl": "椰奶 33cl"
+    },
+    "details": {
+      "10 pièces": "10个",
+      "10 Pièces": "10个",
+      "10 pieces": "10个",
+      "6 pièces": "6个",
+      "20 Pièces.": "20个",
+      "20 pieces.": "20个",
+      "Deux pièces": "2个",
+      "Algues Kelp": "海带",
+      "Viande de bœuf : entrecôte": "牛肉部位：肋眼（entrecôte）",
+      "Épicé": "辣",
+      "10 pièces. Farce : porc et ciboulettes": "10个 · 馅料：猪肉韭菜",
+      "10 pièces. Farce : poulet et maïs": "10个 · 馅料：鸡肉玉米",
+      "Bière chinoise": "中国啤酒",
+      "Une boisson fraîche et désaltérante, alliant la douceur du miel à la fraîcheur acidulée du citron.": "清爽解渴，蜂蜜的甘甜配上柠檬的微酸。",
+      "Canette": "罐装",
+      "canette": "罐装",
+      "Bouteille": "瓶装"
+    }
+  },
+  "galerie_alt": {
+    "_note": "Textes alternatifs du ruban de photos, dans l’ordre de js/render.js > GALERIE.",
+    "zh": [
+      "用筷子夹起的绿色饺子",
+      "打开的一笼小笼包",
+      "鲜虾炒面",
+      "叠放的蒸笼和红色扇子",
+      "端上桌的一碗汤饺",
+      "蘸着辣椒酱的炸点心",
+      "芝麻糖和茶壶",
+      "印着店标的餐垫上的炸点心"
+    ]
+  }
+}

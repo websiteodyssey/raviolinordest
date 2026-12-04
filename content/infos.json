@@ -1,0 +1,277 @@
+{
+  "_lisezmoi": "Source de vérité = https://www.raviolinordest.fr/ (relevé le 04/12/2026 ; HTML brut dans _source/html). Valeurs copiées telles quelles, majuscules comprises. null = introuvable → À FOURNIR. Statuts : OK, CASSE, A_VERIFIER, INACTIF. Un bouton ne s’affiche que si statut = OK.",
+  "enseigne": {
+    "nom_site_fr": "Raviolis Nord-Est",
+    "nom_logo": "RAVIOLI NORD-EST",
+    "nom_zh": "东北饺子王",
+    "depuis": 2009,
+    "note": "« Raviolis Nord-Est » (titres de raviolinordest.fr) et « Ravioli Nord-Est » (logo, texte Belleville, site Ody) coexistent",
+    "source": "https://www.raviolinordest.fr/"
+  },
+  "restaurants": [
+    {
+      "cle": "chatelet",
+      "nom": "Châtelet",
+      "nom_zh": null,
+      "adresse": "115 Rue Saint-Denis",
+      "code_postal": "75001",
+      "ville": "Paris",
+      "telephone": "09 81 17 19 08",
+      "telephone_lien": "tel:+33981171908",
+      "horaires": null,
+      "accroche": "Au cœur de l’effervescence parisienne",
+      "presentation": "Situé en plein centre de Châtelet, à deux pas des boutiques et des ruelles animées, notre restaurant est un cocon chaleureux où partager un moment gourmand, en tête-à-tête ou entre amis. Une pause savoureuse au milieu du dynamisme parisien.",
+      "premiere_adresse": false,
+      "liens": {
+        "reserver": {
+          "url": "https://reservation.joinoko.com/7fa11b8b819a30172680cd37",
+          "statut": "CASSE",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "HTTP 200 mais page blanche (testé aussi en /choice-people/ : blanche)"
+        },
+        "emporter": {
+          "url": "https://takeaway.tablemi.com/7fa11b8b819a30172680cd37",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche « 115 Rue St Denis, 75001 Paris », +33 9 81 17 19 08"
+        },
+        "livraison": {
+          "url": "https://deliveroo.fr/fr/menu/paris/1er-louvre/raviolis-nord-est",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "ouvert dans Edge visible le 04/12/2026 : page « Raviolis Nord Est 🥟 - St Denis »"
+        },
+        "menu": {
+          "url": "https://cdn.prod.website-files.com/667c95db8612fff930abba2d/68d2de151eabaabec944b2ea_1%20menu.pdf",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "PDF 10 pages (images)"
+        }
+      },
+      "facade": "_assets/site-actuel/ody/devanture-chatelet.webp"
+    },
+    {
+      "cle": "belleville",
+      "nom": "Belleville",
+      "nom_zh": null,
+      "adresse": "11 Rue civiale",
+      "code_postal": "75010",
+      "ville": "Paris",
+      "telephone": "+33 1 75 50 88 03",
+      "telephone_lien": "tel:+33175508803",
+      "horaires": null,
+      "accroche": "Depuis 2009, le berceau de Ravioli Nord-Est",
+      "presentation": "Tout a commencé ici, en 2009, dans une petite adresse de Belleville : une recette de famille venue du Nord-Est de la Chine, quelques tables, et l'envie de faire découvrir aux Parisiens les vrais raviolis de notre enfance. Dix-sept ans plus tard, ce comptoir reste notre maison-mère – celle où l'on pétrit, plie et déguste les raviolis comme au premier jour. Entre murs patinés par le temps et parfums de bouillons qui s'échappent en cuisine, Belleville n'est pas seulement notre première adresse : c'est la racine de toute l'histoire Ravioli Nord-Est.",
+      "premiere_adresse": true,
+      "depuis": 2009,
+      "liens": {
+        "reserver": {
+          "url": "https://reservation.joinoko.com/choice-people/308c9196b93d1c8f4a527c80",
+          "statut": "CASSE",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "HTTP 200 mais page blanche dans Edge (testé 2 fois le 04/12/2026, 6 s puis 12 s d’attente)"
+        },
+        "emporter": {
+          "url": "https://takeaway.tablemi.com/308c9196b93d1c8f4a527c80",
+          "statut": "CASSE",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "HTTP 404 : « Désolé, nous n’avons pas réussi à charger la carte »"
+        },
+        "livraison": {
+          "url": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/ravioli-nord-est",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "ouvert dans Edge visible le 04/12/2026 : page « Raviolis Nord Est 🥟 - Civiale »"
+        },
+        "menu": {
+          "url": "https://cdn.prod.website-files.com/667c95db8612fff930abba2d/6afd8f8fa7b269ef570bde79_Menu_75017_web.pdf",
+          "statut": "A_VERIFIER",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "PDF nommé « Menu_75017 » (= Batignolles) lié depuis la fiche Belleville"
+        },
+        "commande_ody": {
+          "url": "https://order.ody.app/4eccca18-e5a8-411d-9859-8295a62973d8",
+          "statut": "INACTIF",
+          "source": "https://raviolinordest.sites.ody.app/contact",
+          "note": "répond 200 mais affiche « La commande en ligne n’est pas disponible pour ce restaurant pour le moment »"
+        }
+      },
+      "facade": "_assets/site-actuel/ody/devanture-belleville.webp"
+    },
+    {
+      "cle": "grands-boulevards",
+      "nom": "Grands Boulevards",
+      "nom_zh": null,
+      "adresse": "17 Rue du Faubourg Montmartre",
+      "code_postal": "75009",
+      "ville": "Paris",
+      "telephone": "01 47 70 32 67",
+      "telephone_lien": "tel:+33147703267",
+      "horaires": null,
+      "accroche": "Une escale gourmande après une journée parisienne",
+      "presentation": "À quelques pas des théâtres et des monuments emblématiques de la capitale, notre restaurant de Grands Boulevards vous accueille dans une ambiance inspirée de la Chine traditionnelle. Que ce soit après une journée de visite ou avant une soirée spectacle, installez-vous autour de nos grandes tables pour un moment convivial en famille, entre amis ou en couple.",
+      "premiere_adresse": false,
+      "liens": {
+        "reserver": {
+          "url": "https://reservation.joinoko.com/choice-people/ef1e4e1c6728e7bbd6b4d2de",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche « Raviolis Nord Est, 17 Rue du Faubourg Montmartre, 75009 Paris »"
+        },
+        "emporter": {
+          "url": "https://takeaway.tablemi.com/ef1e4e1c6728e7bbd6b4d2de",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche 17 Rue du Faubourg Montmartre, 01 47 70 32 67"
+        },
+        "livraison": {
+          "url": "https://deliveroo.fr/fr/menu/paris/9eme-opera/raviolis-chinois-nord-est-fb-montmartre",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "ouvert dans Edge visible le 04/12/2026 : page « Raviolis Nord Est 🥟 - Fb Montmartre »"
+        },
+        "menu": {
+          "url": "https://cdn.prod.website-files.com/667c95db8612fff930abba2d/68b5e4bed23ff73473adc067_9.pdf",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "PDF 8 pages (images)"
+        }
+      },
+      "facade": null
+    },
+    {
+      "cle": "batignolles",
+      "nom": "Batignolles",
+      "nom_zh": null,
+      "adresse": "54 Rue Legendre",
+      "code_postal": "75017",
+      "ville": "Paris",
+      "telephone": "+33 1 86 04 07 06",
+      "telephone_lien": "tel:+33186040706",
+      "horaires": null,
+      "accroche": "L'authenticité d'une cantine chinoise, la douceur d'un quartier de voisinage",
+      "presentation": "Au cœur des Batignolles, quartier bohème où se mêlent marchés, familles et cafés de rue, notre adresse du 17e s'inscrit comme la cantine chinoise du voisinage. On y pousse la porte pour un déjeuner du marché, un dîner en famille ou simplement un bol de raviolis faits maison – ceux que l'on mange sans chichis, au coude-à-coude, comme dans les ruelles du Nord-Est chinois. Deux cultures populaires qui se parlent la même langue : celle du bien-manger partagé, sans modération.",
+      "premiere_adresse": false,
+      "liens": {
+        "reserver": {
+          "url": "https://reservation.joinoko.com/choice-people/f5df757e9a595dae338a7e94",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche « Ravioli nord est, 54 Rue Legendre, 75017 Paris »"
+        },
+        "emporter": {
+          "url": "https://takeaway.tablemi.com/f5df757e9a595dae338a7e94",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche 54 Rue Legendre, +33186040706"
+        },
+        "livraison": {
+          "url": "https://deliveroo.fr/fr/menu/paris/villiers/raviolis-nord-est-legendre",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "ouvert dans Edge visible le 04/12/2026 : page « Raviolis Nord Est 🥟 - Legendre »"
+        },
+        "menu": {
+          "url": "https://cdn.prod.website-files.com/667c95db8612fff930abba2d/6afd8f8fa7b269ef570bde79_Menu_75017_web.pdf",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "PDF 4 pages"
+        }
+      },
+      "facade": null
+    },
+    {
+      "cle": "montparnasse",
+      "nom": "Montparnasse",
+      "nom_zh": null,
+      "adresse": "10 bis Rue de la Gaîté",
+      "code_postal": "75014",
+      "ville": "Paris",
+      "telephone": "+33 1 70 69 26 91",
+      "telephone_lien": "tel:+33170692691",
+      "horaires": null,
+      "accroche": "Une pause gourmande rue de la Gaîté.",
+      "presentation": "Au 10 bis rue de la Gaîté, notre adresse du 14e vous accueille autour des saveurs du Nord-Est de la Chine. Raviolis, xiaolongbao et nouilles se partagent à table, pour un déjeuner, un dîner entre amis ou un repas en famille. Installez-vous pour une pause conviviale au cœur de Montparnasse, ou commandez à emporter pour retrouver vos spécialités préférées chez vous.",
+      "premiere_adresse": false,
+      "liens": {
+        "reserver": {
+          "url": "https://reservation.joinoko.com/choice-people/6dbc92880dea3eb18a6f4944",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche « RAVIOLI NORD EST GAITE, 10 bis rue de la Gaité, 75014 Paris »"
+        },
+        "emporter": {
+          "url": "https://takeaway.tablemi.com/6dbc92880dea3eb18a6f4944",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "affiche 10 bis rue de la Gaité, 01 70 69 26 91"
+        },
+        "livraison": {
+          "url": "https://deliveroo.fr/fr/menu/paris/paris-14eme-montparnasse-port-royal/raviolis-nord-est-gaite",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "ouvert dans Edge visible le 04/12/2026 : page « Raviolis Nord Est 🥟 - Montparnasse »"
+        },
+        "menu": {
+          "url": "https://demo87.joinoko.com/menu",
+          "statut": "OK",
+          "source": "https://www.raviolinordest.fr/",
+          "note": "carte en ligne « Restaurant RAVIOLI NORD EST GAITE » (le sous-domaine s’appelle « demo87 »)"
+        }
+      },
+      "facade": null
+    }
+  ],
+  "a_propos": {
+    "titre": "A propos de nous",
+    "textes": [
+      "Ravioli Nord Est vous invite à venir déguster ses spécialités chinoises du Nord Est...",
+      "C'est dans un cadre résolument moderne et cosy que nous vous invitons à venir savourer nos spécialités chinoises."
+    ],
+    "source": "https://www.raviolinordest.fr/"
+  },
+  "accroches": {
+    "accueil": {
+      "titre": "Bienvenue Chez Raviolis Nord-Est",
+      "texte": "Dégustez les meilleurs raviolis de Paris grâce à une sélection de recettes iconiques et signatures",
+      "hashtag": "#raviolisMaison",
+      "source": "https://www.raviolinordest.fr/"
+    },
+    "restaurant": {
+      "texte": "Nos raviolis sont préparés chaque matin dans notre établissement. Cette recette est transmise depuis trois générations",
+      "source": "https://www.raviolinordest.fr/restaurant"
+    },
+    "menu": {
+      "texte": "''Ici, chaque bouchée raconte une histoire du Nord-Est de la Chine.''",
+      "source": "https://www.raviolinordest.fr/menu"
+    },
+    "reserver": {
+      "texte": "\"Des saveurs d’ailleurs, un savoir-faire d’ici : bienvenue chez Raviolis Nord-Est.\"",
+      "source": "https://www.raviolinordest.fr/reserver"
+    }
+  },
+  "reseaux": {
+    "instagram": {
+      "url": "https://www.instagram.com/raviolinordest/",
+      "statut": "OK",
+      "source": "https://www.raviolinordest.fr/"
+    },
+    "tiktok": {
+      "url": "https://www.tiktok.com/@raviolinordest",
+      "statut": "OK",
+      "source": "https://www.raviolinordest.fr/contact"
+    }
+  },
+  "email": null,
+  "horaires": null,
+  "mentions_legales": null,
+  "meta": {
+    "title": "Raviolis Nord-Est I 100% Maison",
+    "description": "Découvrez Raviolis Nord-Est, votre destination pour des raviolis 100% maison. Savourez des recettes authentiques préparées avec des ingrédients frais et de qualité, pour une expérience culinaire réconfortante et savoureuse. Commandez en ligne ou visitez-nous pour déguster nos spécialités !",
+    "og_image": null,
+    "canonical": "https://raviolinordest.fr/",
+    "source": "https://www.raviolinordest.fr/",
+    "note": "aucune og:image sur raviolinordest.fr ; le site Ody déclare https://raviolinordest.fr/images/grande-tablee.webp, qui n’existe pas sur ce domaine (301)"
+  },
+  "credit_actuel": "@Raviolis nord-est by Esekai agency (https://www.esekai.agency/fr)"
+}
